@@ -16,16 +16,14 @@ The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conver
 Please install and source the latest version of EMAN2 from http://blake.bcm.edu/emanwiki/EMAN2.
 
 ### Python 
-Make sure that the following list of Python dependencies is installed on your system
+Make sure that the following list of Python dependencies is installed on your system 
 
-* pylab 
 * python-matplotlib
 * python-tk
 * python-imaging
 * python-imaging-tk
 * python-unipath
-
-* and some more, list not complete yet.
+* and maybe some more...
 
 ## Installation of the automator GUI
 Just download the following files from 2dx repository and store them in a new folder
