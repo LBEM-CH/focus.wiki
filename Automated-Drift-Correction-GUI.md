@@ -66,4 +66,9 @@ To export images to a particular folder you can use the provided export mechanis
 Select this option when recording data in "Super-resolution mode". In this mode Gatan's K2 summit records images with 8k x 8k pixels in size. Following Yifan Cheng's publications we binn these images by Fourier-space cropping and correction for drift on the binned raw stack. The final 4k aligned average is stored in the selected output directory.
 
 ## Dose-pair data acquisition (under development)
-On a K2 summit you can record images over a uncommon large time, resulting in an image of an over-exposed sample. Enabling this option will generate two drift-corrected averages: (i) corrected average where the selected parameters are applied and (ii) drift-corrected average on the entire over-exposed stack. The high-dose average for instance can be used for easier particle picking whereas the 3D refinement is run on the low-dose (high-resolution) data.
+
+### General idea
+On a K2 summit you can record images over a uncommon large exposure time, resulting in an image of an over-exposed (burned) sample. Enabling this option will generate two drift-corrected averages: (i) corrected average where the selected parameters are applied and (ii) drift-corrected average on the entire over-exposed stack. 
+
+### Possible application
+The high-dose average for instance can be used for easier particle picking whereas the 3D refinement is run on the low-dose (high-resolution) data. 
