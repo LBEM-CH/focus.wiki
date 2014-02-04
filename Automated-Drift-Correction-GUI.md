@@ -62,8 +62,7 @@ In cases where the automation crashed you can try to fix the process by means of
 ## Export dialog
 To export images to a particular folder you can use the provided export mechanism. Just select an export location (by clicking on `Change Export Location`), select the image to export from the list of image names and click on `Export Image`. 
 
-## Super-resolution mode
-under development
+## Super-resolution mode (under development)
+Select this option when recording data in "Super-resolution mode". In this mode Gatan's K2 summit records images with 8k x 8k pixels in size. Following Yifan Cheng's publications we binn these images by Fourier-space cropping and correction for drift on the binned raw stack. The final 4k aligned average is stored in the selected output directory.
 
-## Dose-pair data acquisition
-under development
+## Dose-pair data acquisition (under development)
