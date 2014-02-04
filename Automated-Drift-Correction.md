@@ -46,9 +46,9 @@ On startup the automator asks you for two directories sequentially. First the so
 
 * `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
 * `Ending Frame Number` Last frame of the stack used to correct for drift. Can be used to get rid of beam-induced damage on the sample. Zero means "use all frames up to the end".
-* `Frame Offset`
-* `Waiting Time`
-* `BFactor`
+* `Frame Offset` Offset used for the correlation function. Suggested to use 1/4 of the total number of frames.
+* `Waiting Time` Time the software waits to make sure that the raw stack is copied entirely to the storage folder.
+* `BFactor` Magic factor applied in Yifang's executable, evidence-based we use 220 for 4k pixel stack
 
 # Special features
 
