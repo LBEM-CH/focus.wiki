@@ -13,3 +13,9 @@ For the motion-correction automator it is important that the executable is calle
 The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conversions.
 Please install and source the latest version of EMAN2 from http://blake.bcm.edu/emanwiki/EMAN2.
 
+### Python 
+Make sure that the following list of Python dependencies is installed on your system
+
+* pylab 
+* matplotlib
+* Tkinter
