@@ -44,13 +44,15 @@ On startup the automator asks you for two directories sequentially. First the so
 
 ## Parameter lists
 
-* `Starting Frame Number`
-* `Ending Frame Number`
+* `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
+* `Ending Frame Number` Last frame of the stack used to correct for drift. Can be used to get rid of beam-induced damage on the sample. Zero means "use all frames up to the end".
 * `Frame Offset`
 * `Waiting Time`
 * `BFactor`
 
 # Special features
+
+## Export dialog
 
 ## Super-resolution mode
 
