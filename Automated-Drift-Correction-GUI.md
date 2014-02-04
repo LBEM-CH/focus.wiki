@@ -46,7 +46,7 @@ On startup the automator asks you for two directories sequentially. First the so
 Launch the automation my clicking on the `Launch Automation` button.
 
 ## Technical realisation
-Once a new image is added to the input folder on the storage server, the automation software copies the new image to the `/tmp` folder of the processing machine. Subsequently the image format is changed using _e2proc2d.py_ such that motion-correction software is able to deal with the raw stack. Once the motion correction is done, the resulting drift-corrected average is stored to the selected output folder. Additionally all diagnostic graphs and figures displayed by the GUI are generated. 
+Once a new image is added to the input folder on the storage server, the automation software copies the new image to the `/tmp` folder of the processing machine. Subsequently the image format is changed using _e2proc2d.py_ such that motion-correction software is able to deal with the raw stack. Once the motion correction is done, the resulting drift-corrected average is stored to the selected output folder. Additionally all diagnostic graphs and figures, which are displayed by the GUI, are generated. 
 
 ## Parameter lists
 * `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
