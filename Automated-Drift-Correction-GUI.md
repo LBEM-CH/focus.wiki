@@ -1,5 +1,4 @@
-User-friendly drift-correction automation build around the motion-correction software originally implemented and described in http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html. Although the originally released software of Yifan Cheng's lab contains a graphical user interface we implemented an interface that is optimized for our hardware setup consisting of a FEI Titan Krios and a Gatan K2 summit.
-
+User-friendly drift-correction automation built around the motion-correction software originally implemented and described in http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html. Although the originally released software of Yifan Cheng's lab contains a graphical user interface we implemented an automation software that is optimized for our hardware setup consisting of a FEI Titan Krios and a Gatan K2 summit.
 
 # Installation
 
@@ -14,7 +13,6 @@ http://daa6.msg.ucsf.edu:8080/MotionCorrection/
 
 Note they have some limitations about the supported GPUs.
 For the motion-correction automator it is important that the executable is called `motioncorr` and that it is available on the terminal. Copying the executable to `/usr/bin` and renaming it is the easiest way.
-
 
 ### EMAN2
 The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conversions.
@@ -48,7 +46,7 @@ On startup the automator asks you for two directories sequentially. First the so
 Launch the automation my clicking on the `Launch Automation` button.
 
 ## Technical realisation
-tbd
+Once a new image is added to the input folder on the storage server, the automation software copies the new image to the `/tmp` folder of the processing machine. Subsequently the image format is changed using _e2proc2d.py_ such that motion-correction software is able to deal with the raw stack. Once the motion correction is done, the resulting drift-corrected average is stored to the selected output folder. Additionally all diagnostic graphs and figures displayed by the GUI are generated. 
 
 ## Parameter lists
 * `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
