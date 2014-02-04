@@ -19,8 +19,12 @@ Please install and source the latest version of EMAN2 from http://blake.bcm.edu/
 Make sure that the following list of Python dependencies is installed on your system
 
 * pylab 
-* matplotlib
-* Tkinter
+* python-matplotlib
+* python-tk
+* python-imaging
+* python-imaging-tk
+* python-unipath
+
 * and some more, list not complete yet.
 
 ## Installation of the automator GUI
