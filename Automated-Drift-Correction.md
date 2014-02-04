@@ -34,4 +34,4 @@ Make sure that the following list of Python dependencies is installed on your sy
 
 ## Super-resolution mode
 
-# Dose-pair data acquisition
+## Dose-pair data acquisition
