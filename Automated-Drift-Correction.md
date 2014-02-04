@@ -6,4 +6,5 @@ Download and install the motion correction developed in Yifan Cheng's Lab from
 
 http://daa6.msg.ucsf.edu:8080/MotionCorrection/
 
-Note they have some limitations about the supported GPUs
+Note they have some limitations about the supported GPUs.
+For the motion-correction automator it is important that the executable is called `motioncorr` and that it is available on the terminal. Copying the executable to `/usr/bin` and renaming it is the easiest way.
