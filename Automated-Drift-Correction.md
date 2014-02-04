@@ -19,3 +19,4 @@ Make sure that the following list of Python dependencies is installed on your sy
 * pylab 
 * matplotlib
 * Tkinter
+* and some more, list not complete yet.
