@@ -20,3 +20,14 @@ Make sure that the following list of Python dependencies is installed on your sy
 * matplotlib
 * Tkinter
 * and some more, list not complete yet.
+
+# Usage
+## Setting up the automation 
+
+## Parameter lists
+
+## Special features
+
+# Super-resolution mode
+
+# Dose-pair data acquisition
