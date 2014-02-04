@@ -38,6 +38,8 @@ Go to this new folder in a terminal and launch the motion correction automator b
 
 On startup the automator asks you for two directories sequentially. First the software needs an input directory, where you store your raw images. Navigate **into** the corresponding directory and click on ok. Second you are asked for an output directory where the software stores the aligned averages.
 
+Launch the automation my clicking on the `Launch Automation` button.
+
 ## Technical realisation
 
 
@@ -52,7 +54,11 @@ On startup the automator asks you for two directories sequentially. First the so
 
 # Special features
 
+## Trouble-shhoting
+In cases where the automation crashed you can try to fix the process by means of the `Troubleshoot` button. In cases where this does not help, just restart the GUI. 
+
 ## Export dialog
+To export images to a particular folder you can use the provided export mechanism. Just select an export location (by clicking on `Change Export Location`), select the image to export from the list of image names and click on `Export Image`. 
 
 ## Super-resolution mode
 
