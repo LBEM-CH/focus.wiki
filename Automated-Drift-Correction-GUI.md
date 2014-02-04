@@ -1,4 +1,6 @@
-## Installation
+User-friendly drift-correction automation build around the motion-correction software originally implemented and described in http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html. 
+
+# Installation
 
 ## External dependencies
 
