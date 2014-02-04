@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 ### Motion Correction Executable
 Download and install the motion correction developed in Yifan Cheng's Lab from
