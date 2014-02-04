@@ -37,11 +37,17 @@ Go to this new folder in a terminal and launch the motion correction automator b
 
 
 # Usage
-### Setting up the automation 
+## Setting up the automation 
+
+On startup the automator asks you for two directories sequentially. First the software needs an input directory, where you store your raw images. Navigate **into** the corresponding directory and click on ok. Second you are asked for an output directory where the software stores the aligned averages.
+
+## Technical realisation
+
 
 ## Parameter lists
 
-## Special features
+
+# Special features
 
 ## Super-resolution mode
 
