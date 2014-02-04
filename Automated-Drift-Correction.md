@@ -29,7 +29,7 @@ Just download the following files from 2dx repository
 * `2dx_automator/motioncorrect_gui.py`
 * `2dx_automator/MotionCorrectionWatcher.py`
 * `2dx_automator/WatcherBaseClass.py`
-* `2dx_automator/driftplotter.py'
+* `2dx_automator/driftplotter.py`
 
 
 
