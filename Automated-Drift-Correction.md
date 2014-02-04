@@ -24,12 +24,15 @@ Make sure that the following list of Python dependencies is installed on your sy
 * and some more, list not complete yet.
 
 ## Installation of the automator GUI
-Just download the following files from 2dx repository
+Just download the following files from 2dx repository and store them in a new folder
 
 * `2dx_automator/motioncorrect_gui.py`
 * `2dx_automator/MotionCorrectionWatcher.py`
 * `2dx_automator/WatcherBaseClass.py`
 * `2dx_automator/driftplotter.py`
+
+Go to this new folder in a terminal and launch the motion correction automator by typing `motioncorrect_gui.py` to the console.
+
 
 
 
