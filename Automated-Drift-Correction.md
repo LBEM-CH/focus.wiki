@@ -41,11 +41,9 @@ On startup the automator asks you for two directories sequentially. First the so
 Launch the automation my clicking on the `Launch Automation` button.
 
 ## Technical realisation
-
-
+tbd
 
 ## Parameter lists
-
 * `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
 * `Ending Frame Number` Last frame of the stack used to correct for drift. Can be used to get rid of beam-induced damage on the sample. Zero means "use all frames up to the end".
 * `Frame Offset` Offset used for the correlation function. Suggested to use 1/4 of the total number of frames.
@@ -61,5 +59,7 @@ In cases where the automation crashed you can try to fix the process by means of
 To export images to a particular folder you can use the provided export mechanism. Just select an export location (by clicking on `Change Export Location`), select the image to export from the list of image names and click on `Export Image`. 
 
 ## Super-resolution mode
+under development
 
 ## Dose-pair data acquisition
+under development
