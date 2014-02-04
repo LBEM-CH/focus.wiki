@@ -33,9 +33,6 @@ Just download the following files from 2dx repository and store them in a new fo
 
 Go to this new folder in a terminal and launch the motion correction automator by typing `motioncorrect_gui.py` to the console.
 
-
-
-
 # Usage
 ## Setting up the automation 
 
@@ -44,8 +41,14 @@ On startup the automator asks you for two directories sequentially. First the so
 ## Technical realisation
 
 
+
 ## Parameter lists
 
+* `Starting Frame Number`
+* `Ending Frame Number`
+* `Frame Offset`
+* `Waiting Time`
+* `BFactor`
 
 # Special features
 
