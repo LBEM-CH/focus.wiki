@@ -1,6 +1,9 @@
-User-friendly drift-correction automation build around the motion-correction software originally implemented and described in http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html. 
+User-friendly drift-correction automation build around the motion-correction software originally implemented and described in http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html. Although the originally released software of Yifan Cheng's lab contains a graphical user interface we implemented an interface that is optimized for our hardware setup consisting of a FEI Titan Krios and a Gatan K2 summit.
+
 
 # Installation
+
+We successfully installed the software on various Linux systems. Currently not other operation system is supported.
 
 ## External dependencies
 
@@ -18,7 +21,7 @@ The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conver
 Please install and source the latest version of EMAN2 from http://blake.bcm.edu/emanwiki/EMAN2.
 
 ### Python 
-Make sure that the following list of Python dependencies is installed on your system 
+Make sure that the following list (valid for Ubunutu-13.10) of Python dependencies is installed on your system:
 
 * python-matplotlib
 * python-tk
