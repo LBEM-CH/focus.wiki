@@ -1,7 +1,6 @@
 # Installation
 
-## Motion Correction Executable
-
+### Motion Correction Executable
 Download and install the motion correction developed in Yifan Cheng's Lab from
 
 http://daa6.msg.ucsf.edu:8080/MotionCorrection/
@@ -10,7 +9,7 @@ Note they have some limitations about the supported GPUs.
 For the motion-correction automator it is important that the executable is called `motioncorr` and that it is available on the terminal. Copying the executable to `/usr/bin` and renaming it is the easiest way.
 
 
-## EMAN2
-
+### EMAN2
 The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conversions.
 Please install and source the latest version of EMAN2 from http://blake.bcm.edu/emanwiki/EMAN2.
+
