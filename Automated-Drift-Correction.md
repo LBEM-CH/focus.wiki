@@ -1,5 +1,7 @@
 ## Installation
 
+## External dependencies
+
 ### Motion Correction Executable
 Download and install the motion correction developed in Yifan Cheng's Lab from
 
@@ -20,6 +22,8 @@ Make sure that the following list of Python dependencies is installed on your sy
 * matplotlib
 * Tkinter
 * and some more, list not complete yet.
+
+## Installation of the automator GUI
 
 # Usage
 ### Setting up the automation 
