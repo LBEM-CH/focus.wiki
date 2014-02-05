@@ -4,6 +4,10 @@
 
 # Access to the repository
 
+# How to use git
+
+# Release process
+
 # Continuous integration with Jenkins
 
 
