@@ -10,6 +10,8 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 [Release Execution Process](https://github.com/C-CINA/2dx/wiki/Release-Execution)
 
+[Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-with-Jenkins)
+
 ## Advanced user documentation
 
 [Motion Correction GUI](https://github.com/C-CINA/2dx/wiki/Automated-Drift-Correction-GUI)
