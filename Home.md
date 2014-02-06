@@ -2,6 +2,8 @@ Welcome to the 2dx developer wiki!
 
 ## 2dx Developer zone
 
+To contribute to the source code just sign up to GitHub and contact the developers under sebastian.scherer@unibas.ch or submit an issue to the bug-tracker
+
 [Basic working with git and branches](https://github.com/C-CINA/2dx/wiki/Branching-in-Git)
 
 [General 2dx development process](https://github.com/C-CINA/2dx/wiki/2dx-Development-Process)
