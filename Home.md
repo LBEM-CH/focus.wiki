@@ -12,6 +12,8 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 [Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-with-Jenkins)
 
+[Release Notes](https://github.com/C-CINA/2dx/wiki/Release-notes)
+
 ## Advanced user documentation
 
 [Motion Correction GUI](https://github.com/C-CINA/2dx/wiki/Automated-Drift-Correction-GUI)
