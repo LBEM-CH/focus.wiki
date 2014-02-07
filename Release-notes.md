@@ -2,7 +2,6 @@
 
 * Internal version control system switched to git
 * `ttfcorfitst` removed from _Unbend2_, as we do not recommend this option at all
-
 * 2dx_automator added
 * Automated drift-correction GUI added 
 * Single Particle Processing scripts added, but not ready to use so far
