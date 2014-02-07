@@ -1,5 +1,6 @@
 ## v3.4.2
 
+* TTF correction script added for images with a higher tilt then a given value
 * Internal version control system switched to git
 * `ttfcorfitst` removed from _Unbend2_, as we do not recommend this option at all
 * 2dx_automator added
