@@ -1,4 +1,4 @@
-### v3.4.2
+## v3.4.2
 
 * Internal version control system switched to git
 * `ttfcorfitst` removed from _Unbend2_, as we do not recommend this option at all
