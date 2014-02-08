@@ -9,8 +9,8 @@
 2. Implement the new feature
 3. Push to remote with `git push origin feature1`
 4. Merge the branch back
-5. Delete the feature branch locally
-6. Delete the feature branch remotely
+5. Delete the feature branch locally `git branch -d feature1`
+6. Delete the feature branch remotely `git push origin :feature1`
 
 ## HowTo checkput a remote feature branch
 1. `git fetch origin`
