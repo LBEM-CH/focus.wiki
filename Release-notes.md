@@ -1,5 +1,6 @@
 ## v3.4.2
 
+* Auto-saving added
 * Move image to another project now supported on right-click, useful in case of two crystal conformations
 * New bug tracker and developer wiki
 * TTF correction script added for images with a higher tilt then a given value
