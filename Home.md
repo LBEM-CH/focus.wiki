@@ -4,6 +4,8 @@ Welcome to the 2dx developer wiki!
 
 To contribute to the source code just sign up to GitHub and contact the developers under sebastian.scherer@unibas.ch or submit an issue to the bug-tracker.
 
+### Development process
+
 [Basic working with git and branches](https://github.com/C-CINA/2dx/wiki/Working-and-Branching-with-Git)
 
 [General 2dx development process](https://github.com/C-CINA/2dx/wiki/2dx-Development-Process)
@@ -11,6 +13,12 @@ To contribute to the source code just sign up to GitHub and contact the develope
 [Release Execution Process](https://github.com/C-CINA/2dx/wiki/Release-Execution)
 
 [Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-with-Jenkins)
+
+### Technical ducomentation
+
+[Configuration parameters](https://github.com/C-CINA/2dx/wiki/Processing-Parameters)
+
+### Release notes
 
 [Release Notes](https://github.com/C-CINA/2dx/wiki/Release-notes)
 
