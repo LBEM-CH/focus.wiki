@@ -51,7 +51,6 @@ Once a new image is added to the input folder on the storage server, the automat
 * `Starting Frame Number` First frame of the stack used for the motion correction. Numbering starts with zero.
 * `Ending Frame Number` Last frame of the stack used to correct for drift. Can be used to get rid of beam-induced damage on the sample. Zero means "use all frames up to the end".
 * `Frame Offset` Offset used for the correlation function. Suggested to use 1/4 of the total number of frames. For a detailed description of the algorithm we refer to the supplementary material of http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html.
-* `Waiting Time` Time the software waits to make sure that the raw stack is copied entirely to the storage folder. Required if the raw data is stored to a network attached storage server over a slow network connection.
 * `BFactor` Magic factor applied in Yifan Cheng's executable, evidence-based we use 220 for 4k pixel stacks.
 
 # Special features
