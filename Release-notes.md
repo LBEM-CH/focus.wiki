@@ -1,5 +1,6 @@
 ## v3.4.2
 
+* Full OSX-10.8 and OSX-10.9 support
 * Auto-saving added
 * Move image to another project now supported on right-click, useful in case of two crystal conformations
 * New bug tracker and developer wiki
