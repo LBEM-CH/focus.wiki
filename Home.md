@@ -20,7 +20,8 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 ### Release notes
 
-[Release Notes](https://github.com/C-CINA/2dx/wiki/Release-notes)
+[Release Notes 3.4.3](https://github.com/C-CINA/2dx/wiki/Release-notes-3.4.3)
+[Release Notes 3.4.2](https://github.com/C-CINA/2dx/wiki/Release-notes-3.4.2)
 
 ## Advanced user documentation
 
