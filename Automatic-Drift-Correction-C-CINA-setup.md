@@ -31,6 +31,12 @@ Some points to keep in mind before starting:
 
 ### Proposed imaging conditions
 
+### Acknowledgments, Papers to cite
+
+[Scherer, S., et al. 2dx_automator: Implementation of a semiautomatic high-throughput high-resolution cryo-electron crystallography pipeline. J. Struct. Biol. (2014)](http://dx.doi.org/10.1016/j.jsb.2014.03.016)
+
+[Li, X., et al., 2013. Electron counting and beam-induced motion correction enable near-atomic-resolution single-particle cryo-EM. Nat. Methods 10, 584–590.](http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html)
+
 ## Automation Setup
 
 ### Proposed project structure
@@ -118,4 +124,3 @@ Comparison of the rotationally averaged power specta (green line from initial da
 
 ## Data Storage (optional)
 
-## Acknowledgments, Papers to cite
