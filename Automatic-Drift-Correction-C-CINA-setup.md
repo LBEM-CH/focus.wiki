@@ -45,7 +45,8 @@ Some points to keep in mind before starting:
 
 ![](https://cloud.githubusercontent.com/assets/591680/2653428/59a80cbc-bfc2-11e3-9f74-4750d459e7fc.png)
 
-**1. Input (storing the raw stacks) and output folder (storing the averages)**
+1. **Input (storing the raw stacks) and output folder (storing the averages)**
+asdfasdf
 2. **Automation control buttons**
 3. **Processing parameter section**
 4. **Export and caching location configuration**
