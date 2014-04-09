@@ -34,6 +34,20 @@ Some points to keep in mind before starting:
 
 ![](https://cloud.githubusercontent.com/assets/591680/2653428/59a80cbc-bfc2-11e3-9f74-4750d459e7fc.png)
 
+1. Input (storing the raw and Output folder
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10
+11.
+12.
+13.
+
 ## Tipps and Tricks
 
 ### Analysing the Drift-profile
