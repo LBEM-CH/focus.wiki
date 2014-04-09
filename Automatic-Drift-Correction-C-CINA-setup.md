@@ -8,6 +8,25 @@ The general setup looks as following:
 
 Images are acquired on the K2 summit and then stored on one of the SSD-raid systems in the K2 computer. The drift-correction runs on a dedicated Linux workstation termed 'drift-corrector'. The on-the-fly processing will be setup such that adding a new raw stack to a particular folder on the SSD-raids triggers the motion-correction. Once a stack is corrected the drift-correction GUI stored the aligned average and the aligned stack on the network attached storage server called cina-qnap01. Storing the aligned stacks is optional. 
 
+### Proposed Workflow
+
+Some points to keep in mind before starting:
+
+* You have to make sure that the drift-correction worked fine during session (see below). Revisiting motion-correction later during the processing is painful and slow. 
+* Only keep good images. It's not worth to keep bad data.
+* Only store the aligned stacks if your processing features "movie-mode" processing, otherwise disable the storing aligned stacks.
+* Storing of raw data should only be done in case your project involves "movie-mode" algorithmic development, e.g. movie-mode unbending for 2D crystals.
+
+### Detailed description of the automated workflow
+
+1. After the correction of a newly added stack is triggered, the raw stack is copied to the drift-corrector over a 10GbE connection to an exceptional fast caching-disk (SSD in PCIE). The raw stack on the SSD of the K2 computer is not touched at all.
+2. The drift-corrector does some data format conversion steps to ensure that the later alignment program understand the input data.
+3. `Super-resolution only:` Input images are binned (done by Fourier-cropping)
+4. GPU-accelerated drift correction of the stack
+5. Uploading of the aligned average and the aligned stack to cina-qnap01
+6. Generation of diagnostic charts used for quality evaluation.
+
+
 ## Automation Setup
 
 
