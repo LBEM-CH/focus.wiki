@@ -45,20 +45,55 @@ Some points to keep in mind before starting:
 
 ![](https://cloud.githubusercontent.com/assets/591680/2653428/59a80cbc-bfc2-11e3-9f74-4750d459e7fc.png)
 
-1. **Input (storing the raw stacks) and output folder (storing the averages)**
-asdfasdf
-2. **Automation control buttons**
-3. **Processing parameter section**
-4. **Export and caching location configuration**
-5. **Troubleshoot button**
-6. **Image overview**
-7. **Reprocess image button**
-8. **Drift profile**
-9. **Operate image buttons**
-10. **Raw Fourier transform**
-11. **Corrected Fourier transform**
-12. **Motion-corrected average (massively binned)**
-13. **Rotational averaged Power-spectrum (green line from initial data, blue line from corrected data)**
+**1. Input (storing the raw stacks) and output folder (storing the averages)**
+
+Text block showing the input and output directory selected while opening the GUI
+
+**2. Automation control buttons**
+
+Buttons used to start and stop the periodic checking of the input folder
+
+**3. Processing parameter section**
+* Starting frame number
+* Ending frame number
+* Offset
+* BFactor
+* Input Type
+
+**4. Export and caching location configuration**
+
+* Export location
+* Store stack option
+* Caching location
+
+**5. Troubleshoot button**
+
+In some rear cases it can be that the automation blocks. Clicking on this button helps in most cases. Before using this option make sure that the automation really stuck and that you are not just waiting for an extremely large image. If troubleshooting did not fix the automation stopping and relaunching the process (button 2) might help. Worst case you have to reopen the GUI
+
+**6. Image overview**
+
+List of all images in your current project. The diagnostic images on the right are always shown for the selected image
+
+**7. Reprocess image button**
+
+In case you want to reprocess an image with changed parameters click on this button. Note that you have to reset the processing parameters after reprocessing, as only one set of parameters can be active for the entire project.
+
+**8. Drift profile**
+
+
+
+**9. Operate image buttons**
+
+* Open image
+* Delete image
+
+**10. Raw Fourier transform**
+
+**11. Corrected Fourier transform**
+
+**12. Motion-corrected average (massively binned)**
+
+**13. Rotational averaged Power-spectrum (green line from initial data, blue line from corrected data)**
 
 ## Tipps and Tricks
 
