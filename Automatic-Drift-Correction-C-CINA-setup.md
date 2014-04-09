@@ -32,7 +32,7 @@ Some points to keep in mind before starting:
 
 ## Drift-correction GUI
 
-![](https://cloud.githubusercontent.com/assets/591680/2653170/f1a8dbae-bfbd-11e3-8243-b26a566edf87.png)
+![](https://cloud.githubusercontent.com/assets/591680/2653428/59a80cbc-bfc2-11e3-9f74-4750d459e7fc.png)
 
 ## Tipps and Tricks
 
