@@ -17,4 +17,8 @@ Images are acquired on the K2 summit and then stored on one of the SSD-raid syst
 
 ## Tipps and Tricks
 
+### Analysing the Drift-profile
+
+![](https://cloud.githubusercontent.com/assets/591680/2653213/a5c00cca-bfbe-11e3-89e9-b3ab8be47bcd.png)
+
 ## Data Storage (optional)
