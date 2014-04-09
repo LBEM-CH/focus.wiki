@@ -1,7 +1,8 @@
-# Hardware Description
+## Hardware Description
 
-# Automation Setup
 
-# Tipps and Tricks
+## Automation Setup
 
-# Data Storage (optional)
+## Tipps and Tricks
+
+## Data Storage (optional)
