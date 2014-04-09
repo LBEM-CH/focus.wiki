@@ -21,7 +21,7 @@ Some points to keep in mind before starting:
 
 1. After the correction of a newly added stack is triggered, the raw stack is copied to the drift-corrector over a 10GbE connection to an exceptional fast caching-disk (SSD in PCIE). The raw stack on the SSD of the K2 computer is not touched at all.
 2. The drift-corrector does some data format conversion steps to ensure that the later alignment program understand the input data.
-3. `Super-resolution only:` Input images are binned (done by Fourier-cropping)
+3. _Super-resolution only:_ Input images are binned (done by Fourier-cropping)
 4. GPU-accelerated drift correction of the stack
 5. Uploading of the aligned average and the aligned stack to cina-qnap01
 6. Generation of diagnostic charts used for quality evaluation.
