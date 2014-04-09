@@ -10,12 +10,15 @@ Images are acquired on the K2 summit and then stored on one of the SSD-raid syst
 
 ### Proposed Workflow
 
+In general the used is that you store the raw stacks as .dm4 in a folder in the X or Y-drive of the K2-computer. The automation running on the Linux-box will use surveil your folder on the K2-controller and data will be moved over an optical cable. All output folders, i.e. aligned average and aligned stack, should be on china-qnap01. Therewith you don't have to move data manually. The idea is that you optimize the drift-correction on the fly during your session and thus storing raw data (huge stacks) is not required in general. Note due to the limited storage space of the extremely fast X and Y drive you have to periodically delete raw stacks there. **Make sure that you delete all data on these buffer drives after your session as the next user needs this space.**
+
 Some points to keep in mind before starting:
 
 * You have to make sure that the drift-correction worked fine during session (see below). Revisiting motion-correction later during the processing is painful and slow. 
 * Only keep good images. It's not worth to keep bad data.
 * Only store the aligned stacks if your processing features "movie-mode" processing, otherwise disable the storing aligned stacks.
 * Storing of raw data should only be done in case your project involves "movie-mode" algorithmic development, e.g. movie-mode unbending for 2D crystals.
+* Always remove your raw stacks
 
 ### Detailed description of the automated workflow
 
@@ -26,10 +29,14 @@ Some points to keep in mind before starting:
 5. Uploading of the aligned average and the aligned stack to cina-qnap01
 6. Generation of diagnostic charts used for quality evaluation.
 
+### Proposed imaging conditions
 
 ## Automation Setup
 
-### Proposed project structure 
+### Proposed project structure
+
+* Buffer folder on X or Y-drive on K2-computer
+* Dedicated folder for each session on cina-qnap01
 
 ### Starting the automation
 1. Open a terminal and type `MC_automator`
@@ -80,7 +87,7 @@ In case you want to reprocess an image with changed parameters click on this but
 
 **8. Drift profile**
 
-
+The line show the drift applied to all frames of the stack. The first frame always is set to (0,0)
 
 **9. Operate image buttons**
 
@@ -89,11 +96,19 @@ In case you want to reprocess an image with changed parameters click on this but
 
 **10. Raw Fourier transform**
 
+Fourier transform of the raw averaged image. Usually the Thon rings are not visible in all directions
+
 **11. Corrected Fourier transform**
+
+Corrected Fourier transform of the aligned average. You should be able to Thon rings out to 3-4A.
 
 **12. Motion-corrected average (massively binned)**
 
-**13. Rotational averaged Power-spectrum (green line from initial data, blue line from corrected data)**
+Preview of the drift-corrected average. Note that due to binning this image has artificially more contrast then the real image.
+
+**13. Rotational averaged Power-spectrum**
+
+Comparison of the rotationally averaged power specta (green line from initial data, blue line from corrected data). 
 
 ## Tipps and Tricks
 
