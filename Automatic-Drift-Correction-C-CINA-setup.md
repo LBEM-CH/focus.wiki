@@ -34,19 +34,19 @@ Some points to keep in mind before starting:
 
 ![](https://cloud.githubusercontent.com/assets/591680/2653428/59a80cbc-bfc2-11e3-9f74-4750d459e7fc.png)
 
-1. Input (storing the raw and Output folder
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10
-11.
-12.
-13.
+1. Input (storing the raw stacks) and output folder (storing the averages)
+2. Automation control buttons
+3. Processing parameter section
+4. Export and caching location configuration
+5. Troubleshoot button
+6. Image overview
+7. Reprocess image button
+8. Drift profile
+9. Operate image buttons
+10. Raw Fourier transform
+11. Corrected Fourier transform
+12. Motion-corrected average (massively binned)
+13. Rotational averaged Power-spectrum (green line from initial data, blue line from corrected data)
 
 ## Tipps and Tricks
 
