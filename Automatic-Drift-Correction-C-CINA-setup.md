@@ -10,6 +10,11 @@ Images are acquired on the K2 summit and then stored on one of the SSD-raid syst
 
 ## Automation Setup
 
+
+## Drift-correction GUI
+
+![](https://cloud.githubusercontent.com/assets/591680/2653170/f1a8dbae-bfbd-11e3-8243-b26a566edf87.png)
+
 ## Tipps and Tricks
 
 ## Data Storage (optional)
