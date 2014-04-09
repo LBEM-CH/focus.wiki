@@ -1,4 +1,6 @@
-## Hardware Description
+## General Description
+
+### Pipeline architecture
 
 The general setup looks as following:
 
