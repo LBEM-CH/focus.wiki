@@ -1,6 +1,6 @@
 ## General Description
 
-This wiki page describes the on-the-fly drift-correction running on the Titan/K2 in our basement.
+This wiki page describes the on-the-fly drift-correction running on a computer next to the console of the Titan/K2-Summit in our basement.
 
 ### Pipeline architecture
 
@@ -12,18 +12,18 @@ Images are acquired on the K2 summit and then stored on one of the SSD-raid syst
 
 ### Proposed Workflow
 
-In general the idea is that you store the raw stacks as .dm4 in a folder in the X or Y-drive of the K2-computer. The automation running on the Linux box will surveil your folder on the K2-computer and data will be copied over an optical cable to the drift-corrector. All output folders, i.e. aligned average and aligned stack, should be on cina-qnap01. Therewith you don't have to move data manually. The idea is that you optimize the drift-correction on the fly during your session and thus storing raw data (huge stacks) is not required in general. Note due to the limited storage space of the extremely fast X and Y drive you have to periodically delete raw stacks there. 
+In general the idea is that you store the raw stacks as .dm4 in a folder in the very fast local SSD-RAID drives called X or Y-drive of the K2-computer. The automation running on the adjacent Linux box will monitor the directory on the K2-computer. If a new stack has arrived in that directory, the data will be copied via a fast connection (an optical cable) to the drift-corrector. All output folders from the drift correction process, i.e. aligned average and aligned stack, should be on the stand-alone hard-drive system called cina-qnap01. Therewith you don't have to move data manually. The idea is that you optimize the drift-correction on the fly during your session and thus storing raw data (huge stacks) is not required in general. Note due to the limited storage space of the extremely fast X and Y drive you have to periodically delete raw stacks there. 
 **Make sure that you delete all data on these buffer drives after your session as the next user needs this space.**
 
 Some points to keep in mind before starting:
 
 * You have to make sure that the drift-correction worked fine during session (see below). Revisiting motion-correction later during the processing is painful and slow. 
 * Only keep good images. It's not worth to keep bad data.
-* Only store the aligned stacks if your processing features "movie-mode" processing or you want to later work on averages featuring a lower cumulated dose, otherwise disable the storing aligned stacks.
 * Storing of raw data should only be done in case your project involves "movie-mode" algorithmic development, e.g. movie-mode unbending for 2D crystals.
-* Avoid storing files with spaces in the filename.
-* **Always remove your raw stacks from the K2 computer!**
-* **If somebody did not delete his/her stuff, feel free to do so!**
+* Only store the aligned stacks if your processing features "movie-mode" processing or you want to later work on averages featuring a lower cumulated dose, otherwise disable the storing aligned stacks.
+* Avoid using filenames with spaces or other strange symbols in the filename.
+* **Always remove your raw stacks from the K2 computer's X and Y drives!**
+* **If somebody did not delete his/her stuff on the X and Y drives, feel free to do so!**
 
 ### Detailed description of the automated workflow
 
