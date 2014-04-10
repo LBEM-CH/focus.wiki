@@ -1,8 +1,10 @@
 ## General Description
 
+This wiki page describes the on-the-fly drift-correction running on the Titan/K2 in our basement.
+
 ### Pipeline architecture
 
-The general setup looks as following:
+The general motion-correction setup looks as following:
 
 ![](https://cloud.githubusercontent.com/assets/591680/2653073/5c5b9902-bfbc-11e3-9f7f-e6fbb5ff8ccb.png)
 
@@ -41,7 +43,7 @@ The count/pixel/sec should always be below 4-6. Note that the value reported by 
 
 Following papers should be cited in your work produced with this setup:
 
-My paper describing the automation setup running in our basement:
+Our paper describing the automation setup running in our basement:
 
 [Scherer, S., et al. 2dx_automator: Implementation of a semiautomatic high-throughput high-resolution cryo-electron crystallography pipeline. J. Struct. Biol. (2014)](http://dx.doi.org/10.1016/j.jsb.2014.03.016)
 
@@ -53,16 +55,21 @@ The paper from Yifan Cheng's lab describing the motion-correction method around 
 
 ### Proposed project structure
 
-* Buffer folder on X or Y-drive on K2-computer
-* Dedicated folder for each session on cina-qnap01
+Raw data should temporarily be stored on the fast drives on the K2 computer. Thus you should create a folder in one of these raid systems. Don't forget to removed this folder after your session. Additionally we suggest to have one folder per session on cina-qnap01. We propose that you have the following subfolders in your session folder on the QNAP:
+
+* `aligned_ave` storing the corrected sum of frames
+* `aligned_stack` (optional) Dedicated folder where the automation keeps the aligned stacks. This option is important in case you want to produce lower dose averages later during the processing.
+* `raw data` In cases where keeping raw data, i.e. unaligned stacks, makes sense you should move these large files to this location after you session and/or after the caching drive is full. In general you should not keep raw data.
+
+*The K2 computer is not the place to store data!* 
 
 ### Starting the automation
-1. Open a terminal and type `MC_automator`
-2. Select input directory for the automation
-3. Select output directory storing the aligned averages
-4. Select directory storing the aligned averages
-
-5. Modify processing parameters as described below
+1. Create all folders, i.e. raw-data cache, session folder including subfolders on the QNAP.
+2. Open a terminal and type `MC_automator`
+3. Select input directory for the automation. Note that you have to navigate into the directory and then click on OK. Only selecting the directory from the top level directory does not work. You find the X caching-drive on the K2 computer under _/run/user/1001/gvfs/ftp:host=192.168.201.1/_, respectively the Y-drive under _/run/user/1001/gvfs/ftp:host=192.168.201.1.port=8021/_.
+4. Select output directory storing the aligned averages. Usually this directory is on the QNAP, which is mounted under _/mnt/cina-qnap01_.
+5. Select directory in the QNAP storing the aligned averages.
+5. Modify processing parameters as described below.
 6. Select input type.
 7. Launch the automation process
 
@@ -135,4 +142,3 @@ Comparison of the rotationally averaged power specta (green line from initial da
 ![](https://cloud.githubusercontent.com/assets/591680/2653213/a5c00cca-bfbe-11e3-89e9-b3ab8be47bcd.png)
 
 ## Data Storage (optional)
-
