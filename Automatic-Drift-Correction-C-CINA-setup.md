@@ -100,7 +100,7 @@ Buttons used to start and stop the periodic checking of the input folder.
 
 **5. Troubleshoot button**
 
-In some rear cases it can be that the automation blocks. Clicking on this button helps in most cases. Before using this option make sure that the automation really stuck and that you are not just waiting for an extremely large image. If troubleshooting did not fix the automation stopping and relaunching the process (button 2) might help. Worst case you have to reopen the GUI
+In some rare cases it can be that the automation blocks. Clicking on this button helps in most cases. Before using this option make sure that the automation really stuck and that you are not just waiting for an extremely large image. If troubleshooting did not fix the automation stopping and relaunching the process (button 2) might help. Worst case you have to reopen the GUI
 
 **6. Image overview**
 
@@ -151,3 +151,15 @@ The left image below shows an example for a reliably drift-corrected image, wher
 ![](https://cloud.githubusercontent.com/assets/591680/2653213/a5c00cca-bfbe-11e3-89e9-b3ab8be47bcd.png)
 
 ## Data Storage (optional)
+
+For the rare case you need to store raw stacks we installed a copy utility program called _RichCopy_ on the K2 computer. Follow this protocol to copy raw stacks:
+
+1. Open _RichCopy_ on the K2 compter (Subfigure A)
+2. The GUI showed in Subfigure B will pop up
+3. Select the input directory for the copy process by clicking on _Source_  (Subfigure C). This directory is usually the on the X or Y-drive and is the particular directory where you stored the raw stacks.
+4. Select the output directory on the QNAP by clicking on _Destination_ (Subfigure D)
+5. Launch the process by clicking on the green play button
+
+**Note that the raw averages will be moved to the destination folder, thus reprocessing these stacks in no longer possible later. The copy process will take a long time as you are moving a lot of data over the regular house network**
+
+![](https://cloud.githubusercontent.com/assets/591680/2665731/6aa31a54-c092-11e3-98b8-d2f131c5dd53.png)
