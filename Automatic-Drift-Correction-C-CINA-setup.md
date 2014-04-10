@@ -90,13 +90,13 @@ Buttons used to start and stop the periodic checking of the input folder.
 * Ending frame number: Similar to "Starting frame number" but defines the last frame used for alignment and averaging. Zero means that all frames are used for the alignment. We propose to set this option to zero as we can later produce lower-dose averages from your aligned stacks
 * Offset: Internal algorithmic parameter of the motion-correction. Optimally this is one forth of the total number of frames used for the alignment. If you record movies with 40 frames set it to 10-12. 
 * BFactor: Internal algorithmic parameter for the motion-correction. For 4k images set it to 220 and for super-resolution images the default value of 150 is good.
-* Input Type: Defines the input type of the stacks. This option has to be in register with the K2 settings. Note that in order to change this value you 
+* Input Type: Defines the input type of the stacks. This option has to be in register with the K2 settings. Note that in order to change this value you stop the automation, change the setting and relaunch the process.
 
 **4. Export and caching location configuration**
 
-* Export location
-* Store stack option
-* Caching location
+* Export location: You can select a folder to where the aligned average is copied once you click on export. This feature is particular useful for screening 2D crystals. In general you don't need this feature
+* Store stack option: Here you select whether and where the aligned stacks are stored. Uncheck the checkbox if you only need the aligned average
+* Caching location: As the speed of the entire automation is limited by the disk speed we use advanced storage technology. By default the automation selects this fast card automatically on our setup. In case you mess this option up, the proper location is _/media/cina_automator/cache_.
 
 **5. Troubleshoot button**
 
@@ -110,14 +110,16 @@ List of all images in your current project. The diagnostic images on the right a
 
 In case you want to reprocess an image with changed parameters click on this button. Note that you have to reset the processing parameters after reprocessing, as only one set of parameters can be active for the entire project.
 
+If the raw stack is deleted/moved away the button is disabled and the stack logically can not be reprocessed.
+
 **8. Drift profile**
 
 The line show the drift applied to all frames of the stack. The first frame always is set to (0,0)
 
 **9. Operate image buttons**
 
-* Open image
-* Delete image
+* Open image: Will open the aligned average with _e2display_. Note that the automation GUI is blocked while an instance of e2display is running.
+* Delete image: Bad images should be deleted via this button, which removed all data related to this stack, i.e. raw stack, aligned stack, aligned average. There is no option to restore a deleted image.
 
 **10. Raw Fourier transform**
 
