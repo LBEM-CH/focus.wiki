@@ -40,7 +40,7 @@ The imaging conditions strongly depend on the sample. Super-resolution mode shou
 
 For high-resolution studies it is worth to use a rather high electron dose, i.e. 30-50 e-/A^2. After you processed these averages we provide a script that extracts averages featuring a lower cumulated dose, i.e. only contain the first N frames. Make sure that you store the aligned stack if you plan to calculate lower-dose maps later.
 
-The count/pixel/sec should always be below 4-6. Note that the value reported by DM4 when operating the K2 in 8k mode has to be multiplied by four to get the counts on the physical pixels.
+The count/pixel/sec should always be below 4-6 for the physical 5-micron pixels of the K2. Note that the value reported by DM4 when operating the K2 in 8k mode has to be multiplied by four to get the counts on the physical pixels.
 
 Don't forget to toggle between 8k and 4k when changing from _Exposure_ to _View_ and back. Otherwise you will end up with a super-resolution search image.
 
@@ -60,7 +60,7 @@ The paper from Yifan Cheng's lab describing the motion-correction method around 
 
 ### Proposed project structure
 
-Raw data should temporarily be stored on the fast drives on the K2 computer. Thus you should create a folder in one of these raid systems. Don't forget to removed this folder after your session. Additionally we suggest to have one folder per session on cina-qnap01. We propose that you have the following subfolders in your session folder on the QNAP:
+Raw data should temporarily be stored on the fast X or Y drives on the K2 computer. Thus you should create a folder in one of these raid systems. Don't forget to removed this folder after your session. Additionally we suggest to have one folder per session on cina-qnap01. We propose that you have the following subfolders in your session folder on the QNAP:
 
 * `aligned_ave` storing the corrected sum of frames.
 * `aligned_stack` (optional) Dedicated folder where the automation keeps the aligned stacks. This option is important in case you want to produce lower dose averages later during the processing.
