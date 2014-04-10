@@ -141,6 +141,13 @@ Comparison of the rotationally averaged power specta (green line from initial da
 
 ### Analysing the Drift-profile
 
+It is important that you optimise the drift-correction during your session.
+If a drift-profile looks physically plausible then we believe the found correction.
+
+If the drift-profile curve shows large (>15 pixels) movements between the first frames you should rerun the automation for this particular image with a higher starting frame number.
+
+The left image below shows an example for a reliably drift-corrected image, whereas for the right image there is no hope to get the correction fixed. 
+
 ![](https://cloud.githubusercontent.com/assets/591680/2653213/a5c00cca-bfbe-11e3-89e9-b3ab8be47bcd.png)
 
 ## Data Storage (optional)
