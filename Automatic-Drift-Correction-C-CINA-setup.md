@@ -31,9 +31,21 @@ Some points to keep in mind before starting:
 
 ### Proposed imaging conditions
 
+The imaging conditions strongly depend on the sample. Super-resolution mode should be used for all studies that target publishing a high-resolution map in the end. For screening or similar tasks the regular 4k counted mode is good enough. 
+
+For high-resolution studies it is worth to use a rather high electron dose, i.e. 30-50 e-/A^2. After you processed these averages we provide a script that extracts averages featuring a lower cumulated dose, i.e. only contain the first X frames. Make sure that you store the aligned stack if you plan to calculate lower-dose maps later.
+
+The count/pixel/sec should always be below 4-6. Note that the value reported by DM4 when operating the K2 in 8k mode has to be multiplied by four to get the counts on the physical pixels.
+
 ### Acknowledgments, Papers to cite
 
+Following papers should be cited in your work produced with this setup:
+
+My paper describing the automation setup running in our basement:
+
 [Scherer, S., et al. 2dx_automator: Implementation of a semiautomatic high-throughput high-resolution cryo-electron crystallography pipeline. J. Struct. Biol. (2014)](http://dx.doi.org/10.1016/j.jsb.2014.03.016)
+
+The paper from Yifan Cheng's lab describing the motion-correction method around which we built the automation.
 
 [Li, X., et al., 2013. Electron counting and beam-induced motion correction enable near-atomic-resolution single-particle cryo-EM. Nat. Methods 10, 584–590.](http://www.nature.com/nmeth/journal/v10/n6/full/nmeth.2472.html)
 
