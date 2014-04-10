@@ -61,7 +61,7 @@ Raw data should temporarily be stored on the fast drives on the K2 computer. Thu
 * `aligned_stack` (optional) Dedicated folder where the automation keeps the aligned stacks. This option is important in case you want to produce lower dose averages later during the processing.
 * `raw data` In cases where keeping raw data, i.e. unaligned stacks, makes sense you should move these large files to this location after you session and/or after the caching drive is full. In general you should not keep raw data.
 
-*The K2 computer is not the place to store data!* 
+**The K2 computer is not the place to store data!**
 
 ### Starting the automation
 1. Create all folders, i.e. raw-data cache, session folder including subfolders on the QNAP.
@@ -71,7 +71,7 @@ Raw data should temporarily be stored on the fast drives on the K2 computer. Thu
 5. Select directory in the QNAP storing the aligned averages.
 5. Modify processing parameters as described below.
 6. Select input type.
-7. Launch the automation process
+7. Launch the automation process.
 
 ## Drift-correction GUI
 
@@ -83,14 +83,14 @@ Text block showing the input and output directory selected while opening the GUI
 
 **2. Automation control buttons**
 
-Buttons used to start and stop the periodic checking of the input folder
+Buttons used to start and stop the periodic checking of the input folder.
 
 **3. Processing parameter section**
-* Starting frame number
-* Ending frame number
-* Offset
-* BFactor
-* Input Type
+* Starting frame number: Due to 'shutter opening' artefact you should remove the two first frames. Optimal setting/ default setting for this value is 2.
+* Ending frame number: Similar to "Starting frame number" but defines the last frame used for alignment and averaging. Zero means that all frames are used for the alignment. We propose to set this option to zero as we can later produce lower-dose averages from your aligned stacks
+* Offset: Internal algorithmic parameter of the motion-correction. Optimally this is one forth of the total number of frames used for the alignment. If you record movies with 40 frames set it to 10-12. 
+* BFactor: Internal algorithmic parameter for the motion-correction. For 4k images set it to 220 and for super-resolution images the default value of 150 is good.
+* Input Type: Defines the input type of the stacks. This option has to be in register with the K2 settings. Note that in order to change this value you 
 
 **4. Export and caching location configuration**
 
