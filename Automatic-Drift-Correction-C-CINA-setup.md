@@ -64,7 +64,7 @@ Raw data should temporarily be stored on the fast drives on the K2 computer. Thu
 
 * `aligned_ave` storing the corrected sum of frames.
 * `aligned_stack` (optional) Dedicated folder where the automation keeps the aligned stacks. This option is important in case you want to produce lower dose averages later during the processing.
-* `raw data` (very optional, not recommended) In cases where keeping raw data, i.e. unaligned stacks, makes sense you should move these large files to this location after you session and/or after the caching drive is full (see below). In general you should not keep raw data.
+* `raw_data` (very optional, not recommended) In cases where keeping raw data, i.e. unaligned stacks, makes sense you should move these large files to this location after you session and/or after the caching drive is full (see below). In general you should not keep raw data.
 
 **The K2 computer is not the place to store data!**
 
