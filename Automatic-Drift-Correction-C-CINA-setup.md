@@ -20,7 +20,8 @@ Some points to keep in mind before starting:
 * Only keep good images. It's not worth to keep bad data.
 * Only store the aligned stacks if your processing features "movie-mode" processing, otherwise disable the storing aligned stacks.
 * Storing of raw data should only be done in case your project involves "movie-mode" algorithmic development, e.g. movie-mode unbending for 2D crystals.
-* Always remove your raw stacks
+* Avoid storing files with spaces in the filename
+* **Always remove your raw stacks**
 
 ### Detailed description of the automated workflow
 
@@ -38,6 +39,8 @@ The imaging conditions strongly depend on the sample. Super-resolution mode shou
 For high-resolution studies it is worth to use a rather high electron dose, i.e. 30-50 e-/A^2. After you processed these averages we provide a script that extracts averages featuring a lower cumulated dose, i.e. only contain the first X frames. Make sure that you store the aligned stack if you plan to calculate lower-dose maps later.
 
 The count/pixel/sec should always be below 4-6. Note that the value reported by DM4 when operating the K2 in 8k mode has to be multiplied by four to get the counts on the physical pixels.
+
+Don't forget to toggle between 8k and 4k when changing from _Exposure_ to _View_ and back. Otherwise you will end up with a super-resolution search image.
 
 ### Acknowledgments, Papers to cite
 
