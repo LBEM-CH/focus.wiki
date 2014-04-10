@@ -6,7 +6,7 @@ This wiki page describes the on-the-fly drift-correction running on a computer n
 
 The general motion-correction setup looks as following:
 
-![](https://cloud.githubusercontent.com/assets/591680/2653073/5c5b9902-bfbc-11e3-9f7f-e6fbb5ff8ccb.png)
+![](https://cloud.githubusercontent.com/assets/591680/2671670/7f7d6dc6-c0dd-11e3-9204-381d9ffeb1d5.png)
 
 Images are acquired on the K2 summit and then stored on one of the SSD-raid systems in the K2 computer. The drift-correction runs on a dedicated Linux workstation termed 'drift-corrector'. The on-the-fly processing will be setup such that adding a new raw stack to a particular folder on the SSD-raids triggers the motion-correction. Once a stack is corrected the drift-correction GUI stores the aligned average and the aligned stack on the network attached storage server called cina-qnap01. Storing the aligned stacks is optional. Raw data is either manually copied or deleted after each session on the microscope. Note that storing raw data is only a good idea if you plan to do method development where raw stacks are required. In most cases storing the aligned stacks is sufficient.
 
