@@ -14,6 +14,8 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 [Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-with-Jenkins)
 
+[2dx Code Architecture](https://github.com/C-CINA/2dx/wiki/2dx_Code_Architecture)
+
 ### Technical ducomentation
 
 [Configuration parameters](https://github.com/C-CINA/2dx/wiki/Processing-Parameters)
