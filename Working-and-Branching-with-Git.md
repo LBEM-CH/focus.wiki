@@ -5,7 +5,7 @@
 4. Share your changes with the other developers with `git push`
 
 ## HowTo create a new branch
-1. Create a local branch with `git checkout feature1`
+1. Create a local branch with `git checkout -b feature1`
 2. Implement the new feature
 3. Push to remote with `git push origin feature1`
 4. Merge the branch back
