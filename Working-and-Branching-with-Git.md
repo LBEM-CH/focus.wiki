@@ -12,6 +12,6 @@
 5. Delete the feature branch locally `git branch -d feature1`
 6. Delete the feature branch remotely `git push origin :feature1`
 
-## HowTo checkput a remote feature branch
+## HowTo checkout a remote feature branch
 1. `git fetch origin`
 2. `git checkout -b feature1 origin/feature1`
