@@ -4,15 +4,19 @@ User-friendly drift-correction automation built around the motion-correction sof
 
 We successfully installed the software on various Linux systems. Currently no other operation system is supported.
 
-## Hardware Requirements
+## Hardware / Operating System Requirements
 ### Minimal Settings (High end gaming-machine)
 * Fast multicore processor, e.g. Intel Core i7-5820K
 * Min 16Gb, better 32Gb fast RAM, e.g. DDR4 (2133 MHz)
-* High-end GPU from NVIDIA with a least 2Gb RAM, e.g. NVIDIA GeForce GTX 780 Ti 
+* High-end GPU from NVIDIA with a least 2Gb RAM, e.g. NVIDIA GeForce GTX 780 Ti
 
 ### Optional Additions 
 * Small but fast SSD used for caching
 * 10GbE P2P connection from K2-computer to the drift-corrector
+
+### Operating System and Drivers
+* You can use your preferred Linux operating system, no Windows or OSX support. We successfully tested the software on the most recent Ubuntu and Fedora distributions
+* Install the most recent NVIDIA graphics drivers
 
 ## External dependencies
 
