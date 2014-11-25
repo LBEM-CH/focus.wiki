@@ -18,6 +18,12 @@ We successfully installed the software on various Linux systems. Currently no ot
 * You can use your preferred Linux operating system, no Windows or OSX support. We successfully tested the software on the most recent Ubuntu and Fedora distributions
 * Install the most recent NVIDIA graphics drivers
 
+### Networking, Raw data transfer
+* For our setup we installed a P2P-connection between the K2-computer and the drift-corrector. We added a 10GbE card 
+to the drift-corrector and made use of the spare 10GbE-plug on the K2-computer. Our users store raw data on the fast Y-partition of the Gatan computer. This partition is exported to the local network, such that the drift-corrector can monitor the raw data directory directly. Whenever a new image is added, the image is copied to the drift-corrector (via a the fast connection) and later the drift-corrected stack and average are moved automatically from the drift-corrector to our regular storage server.
+
+* Alternatively you can also store raw data directly from the K2-computer to a network attached storage (NAS). In this case the drift-corrector has to monitor a directory on your NAS. Logically there is no difference to the solution described above, but in practice you could suffer from slower network connections as you are most likely not using a fast 10GbE network.
+
 ## External dependencies
 
 ### Motion Correction Executable
