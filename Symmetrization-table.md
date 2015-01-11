@@ -1,12 +1,7 @@
 Symmetrization table listing various symmetric indices and their corresponding phase changes:
-``
+
 Various Operations and change of index:
-    #Op 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
-     H=-h +h -h +k +k -k -k +h -h +k -k -h +h -h +h -h +h -h +k +k -k -k +h -h +k -k -h +h -h +h
-                                        -k +k -k +k                                  -k +k -k +k
-     K=+k -k -k +h -h +h -h -h +h -h +h +h -h +k -k +k -k -k +h -h +h -h -h +h -h +h +h -h +k -k
-                            -k +k -k +k                                  -k +k -k +k            
-     L=+l +l +l +l +l +l +l +l +l +l +l +l +l +l +l -l -l -l -l -l -l -l -l -l -l -l -l -l -l -l
+    
      
      Phase changes in the following way:
      Codes:
@@ -17,6 +12,13 @@ Various Operations and change of index:
      L  : Differ by 180 * L
      HK : Differ by 180 * (H+K)
      
+     #Op 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+     H= -h +h -h +k +k -k -k +h -h +k -k -h +h -h +h -h +h -h +k +k -k -k +h -h +k -k -h +h -h +h
+                                         -k +k -k +k                                  -k +k -k +k
+     K= +k -k -k +h -h +h -h -h +h -h +h +h -h +k -k +k -k -k +h -h +h -h -h +h -h +h +h -h +k -k
+                             -k +k -k +k                                  -k +k -k +k            
+     L= +l +l +l +l +l +l +l +l +l +l +l +l +l +l +l -l -l -l -l -l -l -l -l -l -l -l -l -l -l -l
+
      Symm       0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29
      p1        -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
      p2        -- --  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- not sure
@@ -34,4 +36,6 @@ Various Operations and change of index:
      p312      -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- --  1
      p321      -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- -- --  1 -- -- --  1 -- -- -- -- --  1 --
      p6        -- --  1 -- -- -- -- -- --  1  1  1  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-     p622      -- --  1 -- -- -- -- -- --  1  1  1  1 -- -- -- -- --  1 -- --  1  1  1 -- -- -- --  1  1 ``
+     p622      -- --  1 -- -- -- -- -- --  1  1  1  1 -- -- -- -- --  1 -- --  1  1  1 -- -- -- --  1  1
+
+***
