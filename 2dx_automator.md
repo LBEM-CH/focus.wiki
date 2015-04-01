@@ -1,1 +1,7 @@
-tbd
+# Wish List
+
+* Automatic detection of file extensions and image sizes (probably with EMAN2)
+* Save paths into an .ini file
+* Better histClim of FFTs
+* Double-click on image panes to open new zoomable window
+* Integration with CTFFIND4 option to find defocus and astigmatism
