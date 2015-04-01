@@ -6,3 +6,4 @@
 * Double-click on image panes to open new zoomable window
 * Integration with CTFFIND4 option to find defocus and astigmatism
 * Save CTFFIND4 results with file
+* Add option to generate an icy mask
