@@ -14,3 +14,4 @@
 * Option to polar-transform FFTs
 * Color image names in side-panel by status (not transferred, transferred, processing, processed)
 * Optical flow distortion map
+* Add acknowledgements (and reference to our papers)
