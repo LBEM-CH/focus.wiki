@@ -10,4 +10,7 @@
 * Do file conversion on a RAMdisk with tmpfs in Linux
 * Fast realspace interpolation of super-resolution images (probably with magic kernel or lanczos2)
 * Multi-process the background tasks (conversion, alignment, characterization) so GUI doesn't hang
+* Question: MultiGPU?
 * Option to polar-transform FFTs
+* Color image names in side-panel by status (not transferred, transferred, processing, processed)
+* Optical flow distortion map
