@@ -9,3 +9,5 @@
 * Add option to generate an icy mask
 * Do file conversion on a RAMdisk with tmpfs in Linux
 * Fast realspace interpolation of super-resolution images (probably with magic kernel or lanczos2)
+* Multi-process the background tasks (conversion, alignment, characterization) so GUI doesn't hang
+* Option to polar-transform FFTs
