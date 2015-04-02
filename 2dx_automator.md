@@ -5,7 +5,7 @@
 * Better histClim of FFTs
 * Double-click on image panes to open new zoomable window
 * Integration with CTFFIND4 option to find defocus and astigmatism
-* Save CTFFIND4 results with file
+* Save CTFFIND4 results with .STAR file
 * Add option to generate an icy mask
 * Do file conversion on a RAMdisk with tmpfs in Linux
 * Fast realspace interpolation of super-resolution images (probably with magic kernel or lanczos2)
