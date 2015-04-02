@@ -8,3 +8,4 @@
 * Save CTFFIND4 results with file
 * Add option to generate an icy mask
 * Do file conversion on a RAMdisk with tmpfs in Linux
+* Fast realspace interpolation of super-resolution images (probably with magic kernel or lanczos2)
