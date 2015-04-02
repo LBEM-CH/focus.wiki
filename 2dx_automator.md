@@ -7,4 +7,4 @@
 * Integration with CTFFIND4 option to find defocus and astigmatism
 * Save CTFFIND4 results with file
 * Add option to generate an icy mask
-* Do file conversion on a RAMdisk
+* Do file conversion on a RAMdisk with tmpfs in Linux
