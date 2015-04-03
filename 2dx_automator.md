@@ -15,3 +15,6 @@
 * Color image names in side-panel by status (not transferred, transferred, processing, processed)
 * Optical flow distortion map
 * Add acknowledgements (and reference to our papers)
+* Configuration menu: permit customization of the plot panel.
+* (Manual) grading of images by the user.  0-5, any zero is a fail and is deleted.
+* Preserve meta-file information from DM4Import in a seperate file (because MRC has limited header space)
