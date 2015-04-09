@@ -13,6 +13,7 @@ We successfully installed the software on various Linux systems. Currently no ot
 ### Optional Additions 
 * Small but fast SSD used for caching
 * 10GbE P2P connection from K2-computer to the drift-corrector
+* Enough RAM to make a RAMdisk for file conversion
 
 ### Operating System and Drivers
 * You can use your preferred Linux operating system, no Windows or OSX support. We successfully tested the software on the most recent Ubuntu and Fedora distributions
