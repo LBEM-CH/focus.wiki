@@ -38,6 +38,8 @@ Note, they have some limitations concerning the supported GPUs (only NVIDIA with
 The motion correction GUI needs EMAN2 for some subtasks, e.g. file format conversions.
 Please install and source the latest version of EMAN2 from http://blake.bcm.edu/emanwiki/EMAN2.
 
+EDIT: The EMAN2 dependency is in the process of being removed to improve portability.
+
 ### Python 
 Make sure that the following list (valid for Ubunutu-13.10) of Python dependencies is installed on your system:
 
@@ -46,7 +48,7 @@ Make sure that the following list (valid for Ubunutu-13.10) of Python dependenci
 * python-imaging
 * python-imaging-tk
 * python-unipath
-* and maybe some more...
+* python-numpy
 
 ## Installation of the automator GUI
 Download the following files from 2dx repository and store them in a new folder
