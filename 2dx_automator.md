@@ -26,3 +26,5 @@
 * Numpy
 * Matplotlib.pylab
 
+Dependencies on EMAN2 and Sparx have been removed.  We now use pure python DM4 and MRC import/export code, which greatly improves Windows compatibility.
+
