@@ -18,6 +18,7 @@
 * Configuration menu: permit customization of the plot panel.
 * (Manual) grading of images by the user.  0-5, any zero is a fail and is deleted.
 * Preserve meta-file information from DM4Import in a seperate file (because MRC has limited header space)
+* Ice thickness estimation (either with GIF or with objective aperture)
 
 # Dependencies
 
