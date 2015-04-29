@@ -4,6 +4,7 @@
 * Save paths and configuration into an .ini file
 * Better histClim of FFTs
 * Double-click on image panes to open new zoomable window
+  Here, the zoomable window should have optimal display quality, not as it is currently in e2display.py. e2display.py is good for displaying the FFT of an image, but when displaying the real-space image, the image is very noisy. It would be idea, if there were a zoom-dependent binning or median-filtering applied.   
 * Integration with CTFFIND4 option to find defocus and astigmatism
 * Save CTFFIND4 results with .STAR file
 * Add option to generate an icy mask
