@@ -21,6 +21,8 @@
 * Preserve meta-file information from DM4Import in a separate file (because MRC has limited header space)
 * Ice thickness estimation (either with GIF or with objective aperture)
 
+* Very transparent and easy launch interface, with explanations of what and where. Example: Define location with input movies. Define format of those movies. Define location of output for raw movies, drift-corrected movies, averaged drift-corrected movies. Define desired format of output.   In the current version, it is not easy to remember what one has to select at what moment.  Also, the last-used settings should be memorised as default values.  
+
 # Dependencies
 
 * Tkinter (will change to PyQT)
@@ -31,4 +33,3 @@
 * pyFFTW
 
 Dependencies on EMAN2 and Sparx have been removed. We now use pure python DM4 and MRC import/export code, which greatly improves Windows compatibility. Anaconda is the recommended Python 2.7 distribution.
-
