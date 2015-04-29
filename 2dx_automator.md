@@ -1,7 +1,7 @@
 # Wish List
 
-* Automatic detection of file extensions and image sizes (probably with EMAN2)
-* Save paths into an .ini file
+* Automatic detection of file extensions and image sizes (done)
+* Save paths and configuration into an .ini file
 * Better histClim of FFTs
 * Double-click on image panes to open new zoomable window
 * Integration with CTFFIND4 option to find defocus and astigmatism
@@ -11,21 +11,24 @@
 * Fast realspace interpolation of super-resolution images (probably with magic kernel or lanczos2)
 * Multi-process the background tasks (conversion, alignment, characterization) so GUI doesn't hang
 * Question: MultiGPU?
+* Add MNXC CPU-based x-correlation for 8k movie processing.
 * Option to polar-transform FFTs
 * Color image names in side-panel by status (not transferred, transferred, processing, processed)
 * Optical flow distortion map
 * Add acknowledgements (and reference to our papers)
 * Configuration menu: permit customization of the plot panel.
 * (Manual) grading of images by the user.  0-5, any zero is a fail and is deleted.
-* Preserve meta-file information from DM4Import in a seperate file (because MRC has limited header space)
+* Preserve meta-file information from DM4Import in a separate file (because MRC has limited header space)
 * Ice thickness estimation (either with GIF or with objective aperture)
 
 # Dependencies
 
-* Tkinter
-* PILLOW (for TkImage, as opposed to PIL, which is deprecated)
-* Numpy
-* Matplotlib.pylab
+* Tkinter (will change to PyQT)
+* PyQwt
+* PILLOW (for TkImage, as opposed to PIL, which is deprecated) (will be removed)
+* Numpy/Scipy
+* Matplotlib
+* pyFFTW
 
-Dependencies on EMAN2 and Sparx have been removed.  We now use pure python DM4 and MRC import/export code, which greatly improves Windows compatibility. Anaconda is the recommended Python 2.7 distribution.
+Dependencies on EMAN2 and Sparx have been removed. We now use pure python DM4 and MRC import/export code, which greatly improves Windows compatibility. Anaconda is the recommended Python 2.7 distribution.
 
