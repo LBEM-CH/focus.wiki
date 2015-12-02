@@ -12,7 +12,7 @@
 
 `vseries open SHRINKWRAP/shrinkwrap_final*.map`
 
-`volume all color #b0b030306060`
+`volume all step 1 color #b0b030306060`
 
 `preset apply pub 4`
 
