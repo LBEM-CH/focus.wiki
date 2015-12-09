@@ -101,7 +101,7 @@ Buttons used to start and stop the periodic checking of the input folder.
 
 * Export location: You can select a folder to where the aligned average is copied once you click on export. This feature is particular useful for screening 2D crystals. In general you don't need this feature.
 * Store stack option: Here you select whether and where the aligned stacks are stored. Uncheck the checkbox if you only need the aligned averages.
-* Caching location: As the speed of the entire automation is limited by the disk speed we use advanced storage technology in the drift-corrector. By default the automation selects this fast card automatically on our setup. In case you mess this option up, the proper location is _/media/cina_automator/cache_.
+* Caching location: As the speed of the entire automation is limited by the disk speed we use advanced storage technology in the drift-corrector. By default the automation selects this fast card automatically on our setup. In case you mess this option up, the proper location is _/mnt/cache_.
 
 **5. Troubleshoot button**
 
