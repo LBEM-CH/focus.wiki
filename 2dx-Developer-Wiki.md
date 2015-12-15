@@ -32,7 +32,7 @@ To contribute to the source code just sign up to GitHub and contact the develope
 [Release Notes 3.4.2](https://github.com/C-CINA/2dx/wiki/Release-notes-3.4.2)
 
 
-## Advanced User Guides
+### Advanced User Guides
 
 [Motion Correction GUI](https://github.com/C-CINA/2dx/wiki/Automated-Drift-Correction-GUI)
 
