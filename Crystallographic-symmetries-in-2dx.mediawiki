@@ -50,7 +50,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1003; Space Group P121
 |}
 
-==== p12_x ====
+==== p12_a ====
 {|
 |2dx code
 |30
@@ -71,7 +71,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1003; Space Group P121
 |}
 
-==== p12_y ====
+==== p12_b ====
 {|
 |2dx code
 |31
@@ -92,7 +92,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 3; Space Group P121
 |}
 
-==== p121_x ====
+==== p121_a ====
 {|
 |2dx code
 |40
@@ -113,7 +113,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1004; Space Group P1211
 |}
 
-==== p121_y ====
+==== p121_b ====
 {|
 |2dx code
 |41
@@ -134,7 +134,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 4; Space Group P1211
 |}
 
-==== c12_x ====
+==== c12_a ====
 {|
 |2dx code
 |50
@@ -155,7 +155,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1005; Space Group C2
 |}
 
-==== c12_y ====
+==== c12_b ====
 {|
 |2dx code
 |51
@@ -197,7 +197,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 16; Space Group P222
 |}
 
-==== p2221_x ====
+==== p2221_a ====
 {|
 |2dx code
 |70
@@ -218,7 +218,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 2017; Space Group P2221
 |}
 
-==== p2221_y ====
+==== p2221_b ====
 {|
 |2dx code
 |73
