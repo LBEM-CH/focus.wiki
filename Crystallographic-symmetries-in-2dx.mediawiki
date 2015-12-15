@@ -17,7 +17,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Identical
 |-
 |Symmetric spots
-|x,y,z
+|(x,y,z)
 |-
 |Additional treatment
 |None
@@ -38,7 +38,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Two fold symmetry with dyad along Z
 |-
 |Symmetric spots
-|x,y,z ; -x,-y,z
+|(x,y,z), (-x,-y,z)
 |-
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
@@ -59,7 +59,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Two fold symmetry with dyad along X
 |-
 |Symmetric spots
-|x,y,z; x,-y,-z
+|(x,y,z), (x,-y,-z)
 |-
 |Additional treatment
 |None
@@ -80,7 +80,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Two fold symmetry with dyad along Y
 |-
 |Symmetric spots
-|x,y,z; -x,y,-z
+|(x,y,z), (-x,y,-z)
 |-
 |Additional treatment
 |phase to 0 or 180 for k=0
@@ -143,7 +143,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Two fold with dyad along X and a phase shift
 |-
 |Symmetric spots
-|x,y,z; x,-y,-z
+|(x,y,z), (x,-y,-z)
 |-
 |Additional treatment
 |phase shift (+1/2, +1/2, 0)
@@ -164,7 +164,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Two fold with dyad along Y and a phase shift
 |-
 |Symmetric spots
-|x,y,z; -x,y,-z
+|(x,y,z), (-x,y,-z)
 |-
 |Additional treatment
 |phase shift (+1/2, +1/2, 0)
