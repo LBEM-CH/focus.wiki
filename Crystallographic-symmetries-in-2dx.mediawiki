@@ -197,7 +197,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 16; Space Group P222
 |}
 
-==== p2221_x_y ====
+==== p2221_x ====
 {|
 |2dx code
 |70
@@ -218,49 +218,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 2017; Space Group P2221
 |}
 
-==== p2221_x_z ====
-{|
-|2dx code
-|71
-|-
-|Summary
-|Two fold screw along X and 2nd axis along Z
-|-
-|Symmetric spots
-|(x,y,z), (1/2+x,-y,-z), (1/2-x,y,-z), (-x,-y,z)
-|-
-|Additional treatment
-|None
-|-
-|MRC equivalent
-|Code 7a; Name p2221_a
-|-
-|CCP4 equivalent
-|Number 1017; Space Group P2221
-|}
-
-==== p2221_y_z ====
-{|
-|2dx code
-|72
-|-
-|Summary
-|Two fold screw along Y and 2nd axis along Z
-|-
-|Symmetric spots
-|(x,y,z), (x,1/2-y,-z), (-x,1/2+y,-z), (-x,-y,z)
-|-
-|Additional treatment
-|None
-|-
-|MRC equivalent
-|Code 7b; Name p2221_b
-|-
-|CCP4 equivalent
-|Number 1017; Space Group P2221
-|}
-
-==== p2221_y_x ====
+==== p2221_y ====
 {|
 |2dx code
 |73
