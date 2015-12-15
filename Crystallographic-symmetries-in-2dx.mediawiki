@@ -16,7 +16,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Identical
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z)
 |-
 |Additional treatment
@@ -34,7 +34,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold symmetry with dyad along Z
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-x,-y,z)
 |-
 |Additional treatment
@@ -52,7 +52,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold symmetry with dyad along X
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (x,-y,-z)
 |-
 |Additional treatment
@@ -70,7 +70,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold symmetry with dyad along Y
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-x,y,-z)
 |-
 |Additional treatment
@@ -88,7 +88,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold screw along X
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (1/2+x,-y,-z)
 |-
 |Additional treatment
@@ -106,7 +106,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold screw along X
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-x,1/2+y,-z)
 |-
 |Additional treatment
@@ -124,7 +124,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold with dyad along X and a phase shift
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (x,-y,-z)
 |-
 |Additional treatment
@@ -142,7 +142,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold with dyad along Y and a phase shift
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-x,y,-z)
 |-
 |Additional treatment
@@ -160,7 +160,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Orthorhombic symmetry
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-x,-y,z), (x,-y,-z), (-x,y,-z)
 |-
 |Additional treatment
@@ -178,7 +178,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold screw along X and 2nd axis along Y
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (1/2+x,-y,-z), (-x,y,-z), (1/2-x,-y,z)
 |-
 |Additional treatment
@@ -196,7 +196,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Two fold screw along Y and 2nd axis along X
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (x,-y,-z), (-x,1/2+y,-z), (-x,1/2-y,z)
 |-
 |Additional treatment
@@ -214,7 +214,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Twofold down Z
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-x,-y,z)
 |-
 |Additional treatment
@@ -232,7 +232,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Orthrhombic with additional phase shift
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-x,-y,z)
 |-
 |Additional treatment
@@ -250,7 +250,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Four fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z)
 |-
 |Additional treatment
@@ -268,7 +268,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Four fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z),(x,-y,-z),(-x,y,-z),(-y,-x,-z),(y,x,-z)
 |-
 |Additional treatment
@@ -286,7 +286,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Four fold up and down
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z),(-x,-y,z),(1/2-y,1/2+x,z),(1/2+y,1/2-x,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-y,-x,-z),(y,x,-z)
 |-
 |Additional treatment
@@ -304,7 +304,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Three fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z)
 |-
 |Additional treatment
@@ -322,7 +322,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Three fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-y,-x,-z), (-x+y,y,-z), (x,x-y,-z) 
 |-
 |Additional treatment
@@ -340,7 +340,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Three fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z), (y,x,-z), (x-y,-y,-z), (-x,-x+y,-z) 
 |-
 |Additional treatment
@@ -358,7 +358,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Six fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z) 
 |-
 |Additional treatment
@@ -376,7 +376,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Summary
 |Six fold
 |-
-|Symmetric spots
+|Symmetry Operators
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z),
 |-
 |
