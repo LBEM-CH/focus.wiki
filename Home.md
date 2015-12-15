@@ -20,17 +20,7 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 [2dx Code Architecture](https://github.com/C-CINA/2dx/wiki/2dx_Code_Architecture)
 
-### Technical documentation
-
 [Configuration parameters](https://github.com/C-CINA/2dx/wiki/Processing-Parameters)
-
-
-### Release notes
-
-[Release Notes 3.5.0](https://github.com/C-CINA/2dx/wiki/Release-notes-3.5.0)
-
-[Release Notes 3.4.2](https://github.com/C-CINA/2dx/wiki/Release-notes-3.4.2)
-
 
 ### Advanced User Guides
 
