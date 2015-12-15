@@ -374,7 +374,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Four fold up and down
 |-
 |Symmetric spots
-|(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z)
+|(x,y,z),(-x,-y,z),(1/2-y,1/2+x,z),(1/2+y,1/2-x,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-y,-x,-z),(y,x,-z)
 |-
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k and Systematic absences for (2n+1,0) and (0,2n+1)
@@ -384,6 +384,69 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |CCP4 equivalent
 |Number 90; Space Group P4212
+|}
+
+==== p3 ====
+{|
+|2dx code
+|130
+|-
+|Summary
+|Three fold
+|-
+|Symmetric spots
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z)
+|-
+|Additional treatment
+|None
+|-
+|MRC equivalent
+|Code 13; Name P3
+|-
+|CCP4 equivalent
+|Number 143; Space Group P3
+|}
+
+==== p312 ====
+{|
+|2dx code
+|140
+|-
+|Summary
+|Three fold
+|-
+|Symmetric spots
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-y,-x,-z), (-x+y,y,-z), (x,x-y,-z) 
+|-
+|Additional treatment
+|phase to 0 or 180 for h=k
+|-
+|MRC equivalent
+|Code 14; Name P312
+|-
+|CCP4 equivalent
+|Number 149; Space Group P312
+|}
+
+==== p321 ====
+{|
+|2dx code
+|150
+|-
+|Summary
+|Three fold
+|-
+|Symmetric spots
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (y,x,-z), (x-y,-y,-z), (-x,-x+y,-z) 
+|-
+|Additional treatment
+|phase to 0 or 180 for (h,0) and (0,k)
+|-
+|MRC equivalent
+|Code 15; Name P321
+|-
+|CCP4 equivalent
+|Number 150; Space Group P321
 |}
 
 == Symmetrization table ==
