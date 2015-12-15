@@ -174,8 +174,6 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 {|
 |2dx/MRC code
 |7a
-|-|MRC equivalent
-|Code 7a; Name p2221_a
 |-
 |Summary
 |Two fold screw along X and 2nd axis along Y
