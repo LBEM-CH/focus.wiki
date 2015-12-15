@@ -1,11 +1,11 @@
-== 2D crystallographic symmetries ==
+=== 2D crystallographic symmetries ===
 A crystallographic space group is the mathematical group of symmetry operations which apply to both the given unit cell and the crystal array. Only a finite number of crystal packing arrangements are possible which counts to 230  possible crystallographic space groups in 3D and reduces to 65 for proteins and chiral molecules.
 
 17 plane groups describe all the possible symmetry arrangements in projection images of 2D crystals. These plane groups are different (but correlate somewhat trivially) to the 17 2D space groups which describe all possible 2D crystal arrangements.
 
 '''NOTE: These are still to be implemented in 2dx, probably in coming versions '''
 
-== Symmetry rules and codes in 2dx ==
+=== Symmetry rules and codes in 2dx ===
 We internally use symmetry codes inspired by MRC software package. The possible symmetries are described below:
 
 ==== p1 ====
@@ -449,7 +449,52 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 150; Space Group P321
 |}
 
-== Symmetrization table ==
+==== p6 ====
+{|
+|2dx code
+|160
+|-
+|Summary
+|Six fold
+|-
+|Symmetric spots
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z) 
+|-
+|Additional treatment
+|phase to 0 or 180 for (h,0) and (0,k)
+|-
+|MRC equivalent
+|Code 16; Name P6
+|-
+|CCP4 equivalent
+|Number 168; Space Group P6
+|}
+
+==== p622 ====
+{|
+|2dx code
+|170
+|-
+|Summary
+|Six fold
+|-
+|Symmetric spots
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z),
+|-
+|
+|(y,x,-z), (x-y,-y,-z), (-x,-x+y,-z), (-y,-x,-z), (-x+y,y,-z), (x,x-y,-z)
+|-
+|Additional treatment
+|phase to 0 or 180 for (h,0) and (0,k)
+|-
+|MRC equivalent
+|Code 17; Name P622
+|-
+|CCP4 equivalent
+|Number 177; Space Group P622
+|}
+
+=== Symmetrization table ===
 Symmetrization table listing various symmetric indices and their corresponding phase changes:
 
 Various Operations and change of index:
