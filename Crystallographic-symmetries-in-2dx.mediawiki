@@ -50,7 +50,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1003; Space Group P121
 |}
 
-==== p12_a ====
+==== p12_x ====
 {|
 |2dx code
 |30
@@ -71,7 +71,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1003; Space Group P121
 |}
 
-==== p12_b ====
+==== p12_y ====
 {|
 |2dx code
 |31
@@ -92,7 +92,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 3; Space Group P121
 |}
 
-==== p121_a ====
+==== p121_x ====
 {|
 |2dx code
 |40
@@ -113,7 +113,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1004; Space Group P1211
 |}
 
-==== p121_b ====
+==== p121_y ====
 {|
 |2dx code
 |41
@@ -134,7 +134,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 4; Space Group P1211
 |}
 
-==== c12_a ====
+==== c12_x ====
 {|
 |2dx code
 |50
@@ -155,7 +155,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1005; Space Group C2
 |}
 
-==== c12_b ====
+==== c12_y ====
 {|
 |2dx code
 |51
@@ -197,19 +197,40 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 16; Space Group P222
 |}
 
-==== p2221_a_x TODO ====
+==== p2221_x_y ====
 {|
 |2dx code
 |70
 |-
 |Summary
-|Two fold screws along X and Y
+|Two fold screw along X and 2nd axis along Y
 |-
 |Symmetric spots
-|(x,y,z), TODO
+|(x,y,z), (1/2+x,-y,-z), (-x,y,-z), (1/2-x,-y,z)
 |-
 |Additional treatment
-|TODO
+|None
+|-
+|MRC equivalent
+|Code 7a; Name p2221_a
+|-
+|CCP4 equivalent
+|Number 2017; Space Group P2221
+|}
+
+==== p2221_x_z ====
+{|
+|2dx code
+|71
+|-
+|Summary
+|Two fold screw along X and 2nd axis along Z
+|-
+|Symmetric spots
+|(x,y,z), (1/2+x,-y,-z), (1/2-x,y,-z), (-x,-y,z)
+|-
+|Additional treatment
+|None
 |-
 |MRC equivalent
 |Code 7a; Name p2221_a
@@ -218,28 +239,152 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 1017; Space Group P2221
 |}
 
-==== p2221_a_y TODO ====
+==== p2221_y_z ====
 {|
 |2dx code
-|70
+|72
 |-
 |Summary
-|Two fold screws along X and Y
+|Two fold screw along Y and 2nd axis along Z
 |-
 |Symmetric spots
-|(x,y,z), TODO
+|(x,y,z), (x,1/2-y,-z), (-x,1/2+y,-z), (-x,-y,z)
 |-
 |Additional treatment
-|TODO
+|None
 |-
 |MRC equivalent
-|Code 7a; Name p2221_a
+|Code 7b; Name p2221_b
 |-
 |CCP4 equivalent
 |Number 1017; Space Group P2221
 |}
 
+==== p2221_y_x ====
+{|
+|2dx code
+|73
+|-
+|Summary
+|Two fold screw along Y and 2nd axis along X
+|-
+|Symmetric spots
+|(x,y,z), (x,-y,-z), (-x,1/2+y,-z), (-x,1/2-y,z)
+|-
+|Additional treatment
+|None
+|-
+|MRC equivalent
+|Code 7b; Name p2221_b
+|-
+|CCP4 equivalent
+|Number 1017; Space Group P2221
+|}
 
+==== p22121 ====
+{|
+|2dx code
+|80
+|-
+|Summary
+|Twofold down Z
+|-
+|Symmetric spots
+|(x,y,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-x,-y,z)
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 8; Name p22121
+|-
+|CCP4 equivalent
+|Number 18; Space Group P21212
+|}
+
+==== c222 ====
+{|
+|2dx code
+|90
+|-
+|Summary
+|Orthrhombic with additional phase shift
+|-
+|Symmetric spots
+|(x,y,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-x,-y,z)
+|-
+|Additional treatment
+|phase shift (1/2,1/2,0) and phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 9; Name c222
+|-
+|CCP4 equivalent
+|Number 21; Space Group C222
+|}
+
+==== p4 ====
+{|
+|2dx code
+|100
+|-
+|Summary
+|Four fold
+|-
+|Symmetric spots
+|(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z)
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 10; Name p4
+|-
+|CCP4 equivalent
+|Number 75; Space Group P4
+|}
+
+==== p422 ====
+{|
+|2dx code
+|110
+|-
+|Summary
+|Four fold
+|-
+|Symmetric spots
+|(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z),(x,-y,-z),(-x,y,-z),(-y,-x,-z),(y,x,-z)
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 11; Name p422
+|-
+|CCP4 equivalent
+|Number 89; Space Group P422
+|}
+
+==== p4212 ====
+{|
+|2dx code
+|120
+|-
+|Summary
+|Four fold up and down
+|-
+|Symmetric spots
+|(x,y,z),(-x,-y,z),(-y,x,z),(y,-x,z)
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k and Systematic absences for (2n+1,0) and (0,2n+1)
+|-
+|MRC equivalent
+|Code 12; Name p4212
+|-
+|CCP4 equivalent
+|Number 90; Space Group P4212
+|}
 
 == Symmetrization table ==
 Symmetrization table listing various symmetric indices and their corresponding phase changes:
