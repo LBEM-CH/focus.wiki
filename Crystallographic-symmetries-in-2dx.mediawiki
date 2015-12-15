@@ -211,7 +211,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p22121 ====
 {|
 |2dx/MRC code
-|80
+|8
 |-
 |Summary
 |Twofold down Z
@@ -229,7 +229,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== c222 ====
 {|
 |2dx/MRC code
-|90
+|9
 |-
 |Summary
 |Orthrhombic with additional phase shift
@@ -247,7 +247,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p4 ====
 {|
 |2dx/MRC code
-|100
+|10
 |-
 |Summary
 |Four fold
@@ -265,7 +265,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p422 ====
 {|
 |2dx/MRC code
-|110
+|11
 |-
 |Summary
 |Four fold
@@ -283,7 +283,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p4212 ====
 {|
 |2dx/MRC code
-|120
+|12
 |-
 |Summary
 |Four fold up and down
@@ -301,7 +301,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p3 ====
 {|
 |2dx/MRC code
-|130
+|13
 |-
 |Summary
 |Three fold
@@ -319,7 +319,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p312 ====
 {|
 |2dx/MRC code
-|140
+|14
 |-
 |Summary
 |Three fold
@@ -337,7 +337,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p321 ====
 {|
 |2dx/MRC code
-|150
+|15
 |-
 |Summary
 |Three fold
@@ -355,7 +355,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p6 ====
 {|
 |2dx/MRC code
-|160
+|16
 |-
 |Summary
 |Six fold
@@ -373,7 +373,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 ==== p622 ====
 {|
 |2dx/MRC code
-|170
+|17
 |-
 |Summary
 |Six fold
