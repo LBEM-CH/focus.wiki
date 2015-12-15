@@ -287,7 +287,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Four fold up and down
 |-
 |Symmetry Operators
-|(x,y,z),(-x,-y,z),(1/2-y,1/2+x,z),(1/2+y,1/2-x,z),(1/2+x,1/2-y,-z),(1/2-x,1/2+y,-z),(-y,-x,-z),(y,x,-z)
+|(x,y,z), (-x,-y,z), (1/2-y,1/2+x,z), (1/2+y,1/2-x,z), (1/2+x,1/2-y,-z), (1/2-x,1/2+y,-z), (-y,-x,-z), (y,x,-z)
 |-
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k and Systematic absences for (2n+1,0) and (0,2n+1)
@@ -350,7 +350,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 150; Space Group P321
 |}
 
-==== p6 ====
+==== p6 ====Symmetric spots
 {|
 |2dx/MRC code
 |16
@@ -377,10 +377,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Six fold
 |-
 |Symmetry Operators
-|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z),
-|-
-|
-|(y,x,-z), (x-y,-y,-z), (-x,-x+y,-z), (-y,-x,-z), (-x+y,y,-z), (x,x-y,-z)
+|(x,y,z), (-y,x-y,z), (-x+y,-x,z), (-x,-y,z), (x-y,x,z), (y,-x+y,z), (y,x,-z), (x-y,-y,-z), (-x,-x+y,-z), (-y,-x,-z), (-x+y,y,-z), (x,x-y,-z)
 |-
 |Additional treatment
 |phase to 0 or 180 for (h,0) and (0,k)
