@@ -10,7 +10,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p1 ====
 {|
-|2dx code
+|2dx/MRC code
 |10
 |-
 |Summary
@@ -31,7 +31,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p2 ====
 {|
-|2dx code
+|2dx/MRC code
 |20
 |-
 |Summary
@@ -52,7 +52,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p12_a ====
 {|
-|2dx code
+|2dx/MRC code
 |30
 |-
 |Summary
@@ -73,7 +73,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p12_b ====
 {|
-|2dx code
+|2dx/MRC code
 |31
 |-
 |Summary
@@ -94,7 +94,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p121_a ====
 {|
-|2dx code
+|2dx/MRC code
 |40
 |-
 |Summary
@@ -115,7 +115,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p121_b ====
 {|
-|2dx code
+|2dx/MRC code
 |41
 |-
 |Summary
@@ -136,7 +136,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== c12_a ====
 {|
-|2dx code
+|2dx/MRC code
 |50
 |-
 |Summary
@@ -157,7 +157,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== c12_b ====
 {|
-|2dx code
+|2dx/MRC code
 |51
 |-
 |Summary
@@ -178,7 +178,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p222 ====
 {|
-|2dx code
+|2dx/MRC code
 |60
 |-
 |Summary
@@ -199,7 +199,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p2221_a ====
 {|
-|2dx code
+|2dx/MRC code
 |70
 |-
 |Summary
@@ -220,7 +220,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p2221_b ====
 {|
-|2dx code
+|2dx/MRC code
 |73
 |-
 |Summary
@@ -241,7 +241,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p22121 ====
 {|
-|2dx code
+|2dx/MRC code
 |80
 |-
 |Summary
@@ -262,7 +262,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== c222 ====
 {|
-|2dx code
+|2dx/MRC code
 |90
 |-
 |Summary
@@ -283,7 +283,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p4 ====
 {|
-|2dx code
+|2dx/MRC code
 |100
 |-
 |Summary
@@ -304,7 +304,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p422 ====
 {|
-|2dx code
+|2dx/MRC code
 |110
 |-
 |Summary
@@ -325,7 +325,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p4212 ====
 {|
-|2dx code
+|2dx/MRC code
 |120
 |-
 |Summary
@@ -346,7 +346,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p3 ====
 {|
-|2dx code
+|2dx/MRC code
 |130
 |-
 |Summary
@@ -367,7 +367,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p312 ====
 {|
-|2dx code
+|2dx/MRC code
 |140
 |-
 |Summary
@@ -388,7 +388,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p321 ====
 {|
-|2dx code
+|2dx/MRC code
 |150
 |-
 |Summary
@@ -409,7 +409,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p6 ====
 {|
-|2dx code
+|2dx/MRC code
 |160
 |-
 |Summary
@@ -430,7 +430,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 
 ==== p622 ====
 {|
-|2dx code
+|2dx/MRC code
 |170
 |-
 |Summary
