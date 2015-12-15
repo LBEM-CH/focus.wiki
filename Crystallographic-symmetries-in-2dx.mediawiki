@@ -1,0 +1,289 @@
+== 2D crystallographic symmetries ==
+A crystallographic space group is the mathematical group of symmetry operations which apply to both the given unit cell and the crystal array. Only a finite number of crystal packing arrangements are possible which counts to 230  possible crystallographic space groups in 3D and reduces to 65 for proteins and chiral molecules.
+
+17 plane groups describe all the possible symmetry arrangements in projection images of 2D crystals. These plane groups are different (but correlate somewhat trivially) to the 17 2D space groups which describe all possible 2D crystal arrangements.
+
+'''NOTE: These are still to be implemented in 2dx, probably in coming versions '''
+
+== Symmetry rules and codes in 2dx ==
+We internally use symmetry codes inspired by MRC software package. The possible symmetries are described below:
+
+==== p1 ====
+{|
+|2dx code
+|10
+|-
+|Summary
+|Identical
+|-
+|Symmetric spots
+|x,y,z
+|-
+|Additional treatment
+|None
+|-
+|MRC equivalent
+|Code 1; Name P1
+|-
+|CCP4 equivalent
+|Number 1003; Space Group P121
+|}
+
+==== p2 ====
+{|
+|2dx code
+|20
+|-
+|Summary
+|Two fold symmetry with dyad along Z
+|-
+|Symmetric spots
+|x,y,z ; -x,-y,z
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 2; Name P2
+|-
+|CCP4 equivalent
+|Number 1003; Space Group P121
+|}
+
+==== p12_a ====
+{|
+|2dx code
+|30
+|-
+|Summary
+|Two fold symmetry with dyad along X
+|-
+|Symmetric spots
+|x,y,z; x,-y,-z
+|-
+|Additional treatment
+|None
+|-
+|MRC equivalent
+|Code 3a; Name p12_a
+|-
+|CCP4 equivalent
+|Number 1003; Space Group P121
+|}
+
+==== p12_b ====
+{|
+|2dx code
+|31
+|-
+|Summary
+|Two fold symmetry with dyad along Y
+|-
+|Symmetric spots
+|x,y,z; -x,y,-z
+|-
+|Additional treatment
+|phase to 0 or 180 for k=0
+|-
+|MRC equivalent
+|Code 3b; Name p12_b
+|-
+|CCP4 equivalent
+|Number 3; Space Group P121
+|}
+
+==== p121_a ====
+{|
+|2dx code
+|40
+|-
+|Summary
+|Two fold screw along X
+|-
+|Symmetric spots
+|(x,y,z), (1/2+x,-y,-z)
+|-
+|Additional treatment
+|None
+|-
+|MRC equivalent
+|Code 4a; Name p121_a
+|-
+|CCP4 equivalent
+|Number 1004; Space Group P1211
+|}
+
+==== p121_b ====
+{|
+|2dx code
+|41
+|-
+|Summary
+|Two fold screw along X
+|-
+|Symmetric spots
+|(x,y,z), (-x,1/2+y,-z)
+|-
+|Additional treatment
+|phase to 0 or 180 for k=0
+|-
+|MRC equivalent
+|Code 4b; Name p121_b
+|-
+|CCP4 equivalent
+|Number 4; Space Group P1211
+|}
+
+==== c12_a ====
+{|
+|2dx code
+|50
+|-
+|Summary
+|Two fold with dyad along X and a phase shift
+|-
+|Symmetric spots
+|x,y,z; x,-y,-z
+|-
+|Additional treatment
+|phase shift (+1/2, +1/2, 0)
+|-
+|MRC equivalent
+|Code 5a; Name c12_a
+|-
+|CCP4 equivalent
+|Number 1005; Space Group C2
+|}
+
+==== c12_b ====
+{|
+|2dx code
+|51
+|-
+|Summary
+|Two fold with dyad along Y and a phase shift
+|-
+|Symmetric spots
+|x,y,z; -x,y,-z
+|-
+|Additional treatment
+|phase shift (+1/2, +1/2, 0)
+|-
+|MRC equivalent
+|Code 5b; Name c12_b
+|-
+|CCP4 equivalent
+|Number 5; Space Group C2
+|}
+
+==== p222 ====
+{|
+|2dx code
+|60
+|-
+|Summary
+|Orthorhombic symmetry
+|-
+|Symmetric spots
+|(x,y,z), (-x,-y,z), (x,-y,-z), (-x,y,-z)
+|-
+|Additional treatment
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|MRC equivalent
+|Code 6; Name P222
+|-
+|CCP4 equivalent
+|Number 16; Space Group P222
+|}
+
+==== p2221_a_x TODO ====
+{|
+|2dx code
+|70
+|-
+|Summary
+|Two fold screws along X and Y
+|-
+|Symmetric spots
+|(x,y,z), TODO
+|-
+|Additional treatment
+|TODO
+|-
+|MRC equivalent
+|Code 7a; Name p2221_a
+|-
+|CCP4 equivalent
+|Number 1017; Space Group P2221
+|}
+
+==== p2221_a_y TODO ====
+{|
+|2dx code
+|70
+|-
+|Summary
+|Two fold screws along X and Y
+|-
+|Symmetric spots
+|(x,y,z), TODO
+|-
+|Additional treatment
+|TODO
+|-
+|MRC equivalent
+|Code 7a; Name p2221_a
+|-
+|CCP4 equivalent
+|Number 1017; Space Group P2221
+|}
+
+
+
+== Symmetrization table ==
+Symmetrization table listing various symmetric indices and their corresponding phase changes:
+
+Various Operations and change of index:
+    
+     
+     Phase changes in the following way:
+     Codes:
+     -- : Not comparable
+     1  : Directly Identical
+     H  : Differ by 180 * H
+     K  : Differ by 180 * K
+     L  : Differ by 180 * L
+     HK : Differ by 180 * (H+K)
+     
+     #Op 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+     H= -h +h -h +k +k -k -k +h -h +k -k -h +h -h +h -h +h -h +k +k -k -k +h -h +k -k -h +h -h +h
+                                         -k +k -k +k                                  -k +k -k +k
+     K= +k -k -k +h -h +h -h -h +h -h +h +h -h +k -k +k -k -k +h -h +h -h -h +h -h +h +h -h +k -k
+                             -k +k -k +k                                  -k +k -k +k            
+     L= +l +l +l +l +l +l +l +l +l +l +l +l +l +l +l -l -l -l -l -l -l -l -l -l -l -l -l -l -l -l
+
+     Symm       0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29
+     p1        -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+     p2        -- --  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+     p12       -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  1 -- -- -- -- -- -- -- -- -- -- -- -- -- --
+     p121      -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  K -- -- -- -- -- -- -- -- -- -- -- -- -- --   
+     c12       -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+     p222      -- --  1 -- -- -- -- -- -- -- -- -- -- -- --  1  1 -- -- -- -- -- -- -- -- -- -- -- -- --  
+     p2221     -- --  L -- -- -- -- -- -- -- -- -- -- -- --  L  1 -- -- -- -- -- -- -- -- -- -- -- -- -- 
+     p22121    -- --  1 -- -- -- -- -- -- -- -- -- -- -- -- HK HK -- -- -- -- -- -- -- -- -- -- -- -- -- 
+     c222      -- --  1 -- -- -- -- -- -- -- -- -- -- -- --  1  1 -- -- -- -- -- -- -- -- -- -- -- -- -- 
+     p4        -- --  1 --  1  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+     p422      -- --  1 --  1  1 -- -- -- -- -- -- -- -- --  1  1 --  1 -- --  1 -- -- -- -- -- -- -- --
+     p4212     -- --  1 -- HK HK -- -- -- -- -- -- -- -- -- HK HK --  1 -- --  1 -- -- -- -- -- -- -- --
+     p3        -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+     p312      -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- --  1
+     p321      -- -- -- -- -- -- -- -- --  1 --  1 -- -- -- -- -- --  1 -- -- --  1 -- -- -- -- --  1 --
+     p6        -- --  1 -- -- -- -- -- --  1  1  1  1 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+     p622      -- --  1 -- -- -- -- -- --  1  1  1  1 -- -- -- -- --  1 -- --  1  1  1 -- -- -- --  1  1
+
+=== Acknowledgements ===
+Per Bullough, University Sheffield, UK (Thanks a lot, Per!!!)
+
+=== Resources ===
+http://img.chem.ucl.ac.uk/sgp/large/sgp.htm
