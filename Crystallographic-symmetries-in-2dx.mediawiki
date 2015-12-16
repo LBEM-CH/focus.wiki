@@ -86,7 +86,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |All phases for k=0 & l=0 should be 0 or 180 (whichever closer)
 |-
 |Systematic absences
-|TODO
+|Amplitudes for (0, 2k+1, 0) = 0
 |-
 |CCP4 equivalent
 |Number 3; Space Group P121
@@ -128,7 +128,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |All phases for k=0 & l=0 should be 0 or 180 (whichever closer)
 |-
 |Systematic absences
-|TODO
+|Amplitudes for (0, 2k+1, 0) = 0
 |-
 |CCP4 equivalent
 |Number 4; Space Group P1211
@@ -149,7 +149,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |phase shift (+1/2, +1/2, 0)
 |-
 |Systematic absences
-|None
+|Amplitudes for spots with mod(h+k,2) equals 1 are 0
 |-
 |CCP4 equivalent
 |Number 1005; Space Group C2
@@ -170,7 +170,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |phase shift (+1/2, +1/2, 0) and all phases for k=0 & l=0 should be 0 or 180 (whichever closer)
 |-
 |Systematic absences
-|TODO
+|Amplitudes for (0, 2k+1, 0) and if mod(h+k,2) equals 1 are 0
 |-
 |CCP4 equivalent
 |Number 5; Space Group C2
@@ -275,7 +275,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |phase shift (1/2,1/2,0) and all phases for l=0 should be 0 or 180 (whichever closer)
 |-
 |Systematic absences
-|TODO
+|Amplitudes for spots with mod(h+k,2) equals 1 are 0
 |-
 |CCP4 equivalent
 |Number 21; Space Group C222
