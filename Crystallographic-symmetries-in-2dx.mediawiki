@@ -22,6 +22,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |None
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 1003; Space Group P121
 |}
@@ -40,6 +43,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 1003; Space Group P121
 |}
@@ -56,6 +62,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |(x,y,z), (x,-y,-z)
 |-
 |Additional treatment
+|None
+|-
+|Systematic absences
 |None
 |-
 |CCP4 equivalent
@@ -76,6 +85,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for k=0
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 3; Space Group P121
 |}
@@ -92,6 +104,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |(x,y,z), (1/2+x,-y,-z)
 |-
 |Additional treatment
+|None
+|-
+|Systematic absences
 |None
 |-
 |CCP4 equivalent
@@ -112,6 +127,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for k=0
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 4; Space Group P1211
 |}
@@ -129,6 +147,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |Additional treatment
 |phase shift (+1/2, +1/2, 0)
+|-
+|Systematic absences
+|None
 |-
 |CCP4 equivalent
 |Number 1005; Space Group C2
@@ -148,6 +169,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase shift (+1/2, +1/2, 0)
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 5; Space Group C2
 |}
@@ -166,6 +190,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 16; Space Group P222
 |}
@@ -182,6 +209,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |(x,y,z), (1/2+x,-y,-z), (-x,y,-z), (1/2-x,-y,z)
 |-
 |Additional treatment
+|None
+|-
+|Systematic absences
 |None
 |-
 |CCP4 equivalent
@@ -202,6 +232,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |None
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 1017; Space Group P2221
 |}
@@ -219,6 +252,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
+|-
+|Systematic absences
+|None
 |-
 |CCP4 equivalent
 |Number 18; Space Group P21212
@@ -238,6 +274,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase shift (1/2,1/2,0) and phase to 0 or 180 for h,0 or 0,k
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 21; Space Group C222
 |}
@@ -255,6 +294,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
+|-
+|Systematic absences
+|None
 |-
 |CCP4 equivalent
 |Number 75; Space Group P4
@@ -274,6 +316,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for h,0 or 0,k
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 89; Space Group P422
 |}
@@ -290,7 +335,10 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |(x,y,z), (-x,-y,z), (1/2-y,1/2+x,z), (1/2+y,1/2-x,z), (1/2+x,1/2-y,-z), (1/2-x,1/2+y,-z), (-y,-x,-z), (y,x,-z)
 |-
 |Additional treatment
-|phase to 0 or 180 for h,0 or 0,k and Systematic absences for (2n+1,0) and (0,2n+1)
+|phase to 0 or 180 for h,0 or 0,k
+|-
+|Systematic absences
+|for (2n+1,0) and (0,2n+1)
 |-
 |CCP4 equivalent
 |Number 90; Space Group P4212
@@ -308,6 +356,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |(x,y,z), (-y,x-y,z), (-x+y,-x,z)
 |-
 |Additional treatment
+|None
+|-
+|Systematic absences
 |None
 |-
 |CCP4 equivalent
@@ -328,6 +379,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for h=k
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 149; Space Group P312
 |}
@@ -345,6 +399,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |Additional treatment
 |phase to 0 or 180 for (h,0) and (0,k)
+|-
+|Systematic absences
+|None
 |-
 |CCP4 equivalent
 |Number 150; Space Group P321
@@ -364,6 +421,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Additional treatment
 |phase to 0 or 180 for (h,0) and (0,k)
 |-
+|Systematic absences
+|None
+|-
 |CCP4 equivalent
 |Number 168; Space Group P6
 |}
@@ -381,6 +441,9 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |-
 |Additional treatment
 |phase to 0 or 180 for (h,0) and (0,k)
+|-
+|Systematic absences
+|None
 |-
 |CCP4 equivalent
 |Number 177; Space Group P622
