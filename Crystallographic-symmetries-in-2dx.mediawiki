@@ -26,7 +26,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |None
 |-
 |CCP4 equivalent
-|Number 1003; Space Group P121
+|Number 1; Space Group P1
 |}
 
 ==== p2 ====
