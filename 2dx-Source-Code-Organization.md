@@ -1,6 +1,6 @@
-The development of 2dx started back in 2005. The aim was to provide the community with a user friendly software package for the image processing of 2D-Electron Crystallography. MRC software package which was written in FORTRAN had many useful functions already written. It all started with merging these packages in a nice GUI program. Today 2dx has a nice looking GUI application, developed in Qt4 which can be operated using Macintosh/Ubuntu/Fedora machines. The source code still has FORTRAN packages from MRC software.
+The development of 2dx started back in 2005. The aim was to provide the community with a user friendly software package for the image processing of 2D-Electron Crystallography. The so-called MRC software package, which was written in FORTRAN77, contained already many useful functions. 2dx started with merging these packages into scripts, which were called from a user-friendly  GUI. Today, 2dx has a modern and appealing GUI application, developed in Qt4 which can be operated using Macintosh/Ubuntu/Fedora machines. The source code still contains many FORTRAN functions from the MRC software, but has more and more other functions, written in Python or C or C++.
 
-The source code is divide into following major folders:
+The source code is divided into following major folders:
 * `apps`: contains all the GUI/apps which are made for 2dx (E.g.: 2dx_gui, 2dx_merge, 2dx_image, 2dx_automator etc.)
     * `apps/src/`: contains source code of GUI, involving Qt functions and routines
     * `apps/resources/config/`: contains all the files for configuration of parameters. If a parameter is to be added, this would be the the place to edit. Specifically it contains the file called `2dx_master.cfg` contains all the parameter information
@@ -15,7 +15,7 @@ The source code is divide into following major folders:
     * `kernel/mrc/source/`: contains all the functionality files required for the project.
 
 
-## Below applies to versions below 3.6.0
+## Below applies to versions below 4.0
 The source code provided on github is divided in the following directories:
 
 * **`2dx_merge`**: contains all the Qt4 related files for 2dx_merge
