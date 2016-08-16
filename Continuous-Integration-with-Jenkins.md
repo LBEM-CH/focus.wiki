@@ -1,1 +1,0 @@
-https://bs-ci02.ethz.ch:8082/
