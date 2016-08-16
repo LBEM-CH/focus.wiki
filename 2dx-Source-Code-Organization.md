@@ -2,6 +2,7 @@ The development of 2dx started back in 2005. The aim was to provide the communit
 
 The source code is divide into following major folders:
 * `apps`: contains all the GUI/apps which are made for 2dx (E.g.: 2dx_gui, 2dx_merge, 2dx_image, 2dx_automator etc.)
+    * `apps/src/`: contains source code of GUI, involving Qt functions and routines
     * `apps/resources/config/`: contains all the files for configuration of parameters. If a parameter is to be added, this would be the the place to edit. Specifically it contains the file called `2dx_master.cfg` contains all the parameter information
 * `scripts/`: contains all the scripts used for processing.
     * `scripts/image`: contains all image processing scripts
@@ -11,7 +12,7 @@ The source code is divide into following major folders:
 * `kernel`:
     * `kernel/toolkit/`: contains all the source files of C++ toolkit used by 2DX
     * `kernel/executables/`: contains all the C++ executables which are based on the toolkit. A standalone new c++ script should be added here.
-* `kernel/mrc/source/`: contains all the functionality files required for the project.
+    * `kernel/mrc/source/`: contains all the functionality files required for the project.
 
 
 ## Below applies to versions below 3.6.0
