@@ -1,5 +1,20 @@
 The development of 2dx started back in 2005. The aim was to provide the community with a user friendly software package for the image processing of 2D-Electron Crystallography. MRC software package which was written in FORTRAN had many useful functions already written. It all started with merging these packages in a nice GUI program. Today 2dx has a nice looking GUI application, developed in Qt4 which can be operated using Macintosh/Ubuntu/Fedora machines. The source code still has FORTRAN packages from MRC software.
 
+The source code is divide into following major folders:
+* `apps`: contains all the GUI/apps which are made for 2dx (E.g.: 2dx_gui, 2dx_merge, 2dx_image, 2dx_automator etc.)
+    * `apps/resources/config/`: contains all the files for configuration of parameters. If a parameter is to be added, this would be the the place to edit. Specifically it contains the file called `2dx_master.cfg` contains all the parameter information
+* `scripts/`: contains all the scripts used for processing.
+    * `scripts/image`: contains all image processing scripts
+    * `scripts/merge`: contains all merging related scripts
+    * `scripts/project`: contains all project related scripts
+    * `scripts/proc`: contains all shared scripts
+* `kernel`:
+    * `kernel/toolkit/`: contains all the source files of C++ toolkit used by 2DX
+    * `kernel/executables/`: contains all the C++ executables which are based on the toolkit. A standalone new c++ script should be added here.
+* `kernel/mrc/source/`: contains all the functionality files required for the project.
+
+
+## Below applies to versions below 3.6.0
 The source code provided on github is divided in the following directories:
 
 * **`2dx_merge`**: contains all the Qt4 related files for 2dx_merge
