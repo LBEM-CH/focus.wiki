@@ -15,7 +15,7 @@ The source code is divided into following major folders:
     * `kernel/mrc/source/`: contains all the functionality files required for the project.
 
 
-## Below applies to versions below 4.0
+## Below applies to versions below 3.6.0
 The source code provided on github is divided in the following directories:
 
 * **`2dx_merge`**: contains all the Qt4 related files for 2dx_merge
