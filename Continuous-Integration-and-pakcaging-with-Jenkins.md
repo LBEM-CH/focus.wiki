@@ -48,6 +48,12 @@ One would need to probably install packages like gcc/g++/gfortran using homebrew
 
 Make sure that the gcc/g++ from the clag is not used to build otherwise it will fail. 
 
+# URLs and uploading to the server
+There are two main files which needs to be uploaded to the server.
+- The package (.deb/.rpm/.dmg): After the package is build it should be uploaded to the developmental branch of appropriate architecture. Eg. for OSX 10.10 is http://www.2dx.unibas.ch/download/osx/osx-10.10/developmental
+
+- The changes.htm file: This file used by the software to guess the latest version of software and should be properly uploaded to the url: http://www.2dx.unibas.ch/documentation/2dx-software/version-change-log/
+
 # Build Job Script Examples
 Some examples of the build scripts that can be specified in CI jobs
 ## Ubuntu
