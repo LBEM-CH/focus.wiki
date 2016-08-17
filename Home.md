@@ -16,9 +16,9 @@ To contribute to the source code just sign up to GitHub and contact the develope
 
 [Release Execution Process](https://github.com/C-CINA/2dx/wiki/Release-Execution)
 
-[Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-and-pakcaging-with-Jenkins)
+[Continuous Integration with Jenkins](https://github.com/C-CINA/2dx/wiki/Continuous-Integration-and-packaging-with-Jenkins)
 
-[2dx Code Architecture](https://github.com/C-CINA/2dx/wiki/2dx-Source-Code-Organization)
+[2dx Code Structure](https://github.com/C-CINA/2dx/wiki/2dx-Source-Code-Organization)
 
 [Configuration parameters](https://github.com/C-CINA/2dx/wiki/Processing-Parameters)
 
