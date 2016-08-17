@@ -5,7 +5,9 @@ Welcome to the 2dx developer wiki!
 To contribute to the source code just sign up to GitHub and contact the developers under nikhil.biyani@unibas.ch or submit an issue to the bug-tracker.
 
 ### User Guides
+
 [Beginners User Guide](http://www.2dx.unibas.ch/documentation/2dx-software/2dx-user-manual-.pdf)
+
 [Crystallographic symmetries in 2dx](https://github.com/C-CINA/2dx/wiki/Crystallographic-symmetries-in-2dx)
 
 ### Advanced User Guides
