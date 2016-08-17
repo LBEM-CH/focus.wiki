@@ -407,7 +407,7 @@ We internally use symmetry codes inspired by MRC software package. The possible 
 |Number 150; Space Group P321
 |}
 
-==== p6 ====Symmetric spots
+==== p6 ====
 {|
 |2dx/MRC code
 |16
