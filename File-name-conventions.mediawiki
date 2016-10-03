@@ -5,7 +5,7 @@ Raw movies are called
 | Variable names
 | Type
 |-
-| oriname.tif        
+| <code>oriname</code>.tif        
 | imagename_original  (path) 
 |  TIFF, LZV compressed, 3838x3710x80
 |-
