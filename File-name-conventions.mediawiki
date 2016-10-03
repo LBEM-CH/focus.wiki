@@ -1,24 +1,24 @@
 Data collection on Titan Krios, run by SerialEM.
-===Raw movies are called
+====Raw movies are called====
 {|
 | File names
 | Variable names
 | Type
 |-
-| ''oriname''.tif        
-| <tt>imagename_original</tt>  (path) 
-|  TIFF, LZV compressed, 3838x3710x80
+|''oriname''.tif        
+|imagename_original (path) 
+|TIFF, LZV compressed, 3838x3710x80
 |-
-| Gainreference.dm4    
-| <tt>gainref_original</tt>    (path) 
+|Gainreference.dm4    
+|gainref_original (path) 
 |   DM4 file, 3838x3710x1
 |-
-| Countdefects.txt     
-| <tt>defects_original</tt>    (path) 
+|Countdefects.txt     
+|defects_original (path) 
 | ASCII list of defect pixels (?)
 |}
 
-===Copied into 2dx as
+====Copied into 2dx as====
 {|
 |-
 |''oriname''.mrcs
@@ -30,7 +30,7 @@ Data collection on Titan Krios, run by SerialEM.
 |DM4 file, 3838x3710x1
 |}
 
-===unpack script.  
+====unpack script.====
 {|
 |-
 |''oriname''_raw.mrcs
@@ -39,14 +39,14 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |''oriname''_raw.mrc
 |raw_gaincorrectedstack_2D
-|-MRC, 3838x3710x1
+|MRC, 3838x3710x1
 |-
 |''oriname''_raw_fft.mrc
 |raw_gaincorrectedstack_2D_fft
 |MRC, 3838x3710x1
 |}
 
-===drift correction script.  
+====drift correction script.====  
 {|
 |-
 |''oriname''_aligned.mrcs
@@ -62,7 +62,7 @@ Data collection on Titan Krios, run by SerialEM.
 |MRC, 3838x3710x1
 |}
 
-===2dx intialize files script.  
+====2dx intialize files script.====
 {|
 |-
 |''oriname''_aligned.mrcs
