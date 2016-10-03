@@ -1,9 +1,9 @@
 Data collection on Titan Krios, run by SerialEM.
 ====Raw movies are called====
 {|
-| File names
-| Variable names
-| Type
+! File names
+! Variable names
+! Type
 |-
 |''oriname''.tif        
 |imagename_original (path) 
@@ -20,6 +20,9 @@ Data collection on Titan Krios, run by SerialEM.
 
 ====Copied into 2dx as====
 {|
+! File names
+! Variable names
+! Type
 |-
 |''oriname''.mrcs
 |import_rawstack
@@ -32,6 +35,9 @@ Data collection on Titan Krios, run by SerialEM.
 
 ====unpack script.====
 {|
+! File names
+! Variable names
+! Type
 |-
 |''oriname''_raw.mrcs
 |raw_gaincorrectedstack
@@ -48,6 +54,9 @@ Data collection on Titan Krios, run by SerialEM.
 
 ====drift correction script.====  
 {|
+! File names
+! Variable names
+! Type
 |-
 |''oriname''_aligned.mrcs
 |movie_stackname
@@ -64,6 +73,9 @@ Data collection on Titan Krios, run by SerialEM.
 
 ====2dx intialize files script.====
 {|
+! File names
+! Variable names
+! Type
 |-
 |''oriname''_aligned.mrcs
 |movie_stackname
