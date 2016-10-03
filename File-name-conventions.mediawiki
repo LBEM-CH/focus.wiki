@@ -33,7 +33,7 @@ Data collection on Titan Krios, run by SerialEM.
 |DM4 file, 3838x3710x1
 |}
 
-====unpack script.====
+====Files after the unpack script.====
 {|
 ! File names
 ! Variable names
@@ -52,7 +52,7 @@ Data collection on Titan Krios, run by SerialEM.
 |MRC, 3838x3710x1
 |}
 
-====drift correction script.====  
+====Files after the drift correction script.====  
 {|
 ! File names
 ! Variable names
@@ -71,7 +71,7 @@ Data collection on Titan Krios, run by SerialEM.
 |MRC, 3838x3710x1
 |}
 
-====2dx intialize files script.====
+====Files after the 2dx intialize files script.====
 {|
 ! File names
 ! Variable names
