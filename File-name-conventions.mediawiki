@@ -1,40 +1,83 @@
 Data collection on Titan Krios, run by SerialEM.
-Raw movies are called
+===Raw movies are called
 {|
 | File names
 | Variable names
 | Type
 |-
 | ''oriname''.tif        
-| imagename_original  (path) 
+| <tt>imagename_original</tt>  (path) 
 |  TIFF, LZV compressed, 3838x3710x80
 |-
 | Gainreference.dm4    
-| gainref_original    (path) 
+| <tt>gainref_original</tt>    (path) 
 |   DM4 file, 3838x3710x1
 |-
 | Countdefects.txt     
-| defects_original    (path) 
+| <tt>defects_original</tt>    (path) 
 | ASCII list of defect pixels (?)
 |}
 
-Copied into 2dx as
-<code>oriname</code>.mrcs              ;   import_rawstack                    ;   MRC, 3838x3710x80
-Gainreference.dm4           ;   import_gainref                     ;   DM4 file, 3838x3710x1
+===Copied into 2dx as
+{|
+|-
+|''oriname''.mrcs
+|import_rawstack
+|MRC, 3838x3710x80
+|-
+|Gainreference.dm4
+|import_gainref 
+|DM4 file, 3838x3710x1
+|}
 
-unpack script.  
-<code>oriname</code>_raw.mrcs          ;   raw_gaincorrectedstack             ;   MRC, 3838x3710x80
-<oriname>_raw.mrc           ;   raw_gaincorrectedstack_2D          ;   MRC, 3838x3710x1
-<oriname>_raw_fft.mrc       ;   raw_gaincorrectedstack_2D_fft      ;   MRC, 3838x3710x1
+===unpack script.  
+{|
+|-
+|''oriname''_raw.mrcs
+|raw_gaincorrectedstack
+|MRC, 3838x3710x80
+|-
+|''oriname''_raw.mrc
+|raw_gaincorrectedstack_2D
+|-MRC, 3838x3710x1
+|-
+|''oriname''_raw_fft.mrc
+|raw_gaincorrectedstack_2D_fft
+|MRC, 3838x3710x1
+|}
 
-drift correction script.  
-<code>oriname</code>_aligned.mrcs      ;    movie_stackname                   ;   MRC, 3838x3710x80
-<code>oriname</code>_aligned.mrc       ;    movie_stackname_2D                ;   MRC, 3838x3710x1
-<code>oriname</code>_aligned_fft.mrc   ;    movie_stackname_2D_fft            ;   MRC, 3838x3710x1
+===drift correction script.  
+{|
+|-
+|''oriname''_aligned.mrcs
+|movie_stackname
+|MRC, 3838x3710x80
+|-
+|''oriname''_aligned.mrc
+|movie_stackname_2D
+|MRC, 3838x3710x1
+|-
+|''oriname''_aligned_fft.mrc
+|movie_stackname_2D_fft
+|MRC, 3838x3710x1
+|}
 
-2dx intialize files script.  
-<code>oriname</code>_aligned.mrcs      ;    movie_stackname                   ;   MRC, 3838x3710x80
-<code>oriname</code>_aligned.mrc       ;    movie_stackname_2D                ;   MRC, 3838x3710x1
-<code>oriname</code>_2dx.mrc           ;    nonmaskimagename                  ;   MRC, 3840x3840x1 (square)
-m<code>oriname</code>_2dx.mrc          ;    imagename                         ;   MRC, 3840x3840x1 (square)
-
+===2dx intialize files script.  
+{|
+|-
+|''oriname''_aligned.mrcs
+|movie_stackname
+|MRC, 3838x3710x80
+|-
+|''oriname''_aligned.mrc
+|movie_stackname_2D
+|MRC, 3838x3710x1
+|-
+|''oriname''_2dx.mrc
+|nonmaskimagename
+|MRC, 3840x3840x1 (square)
+|-
+|m''oriname''_2dx.mrc
+|imagename
+|MRC, 3840x3840x1 (square)
+|}
