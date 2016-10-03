@@ -11,6 +11,7 @@ To contribute to the source code just sign up to GitHub and contact the develope
 [Crystallographic symmetries in 2dx](https://github.com/C-CINA/2dx/wiki/Crystallographic-symmetries-in-2dx)
 
 ### Advanced User Guides
+[File name conventions](https://github.com/C-CINA/2dx/wiki/File-name-conventions)
 
 [Motion Correction GUI](https://github.com/C-CINA/2dx/wiki/Automated-Drift-Correction-GUI)
 
