@@ -93,3 +93,14 @@ Data collection on Titan Krios, run by SerialEM.
 |imagename
 |MRC, 3840x3840x1 (square)
 |}
+
+====Files after the 2dx CTF Correction (Part 1) script:====
+{|
+! File names
+! Variable names
+! Type
+|-
+|image_ctfcor.mrc
+|
+|MRC, 3840x3840x1
+|}
