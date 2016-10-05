@@ -39,16 +39,16 @@ Data collection on Titan Krios, run by SerialEM.
 ! Variable names
 ! Type
 |-
-|''oriname''_raw.mrcs
-|raw_gaincorrectedstack
+|raw_gaincorrectedstack.mrcs
+|
 |MRC, 3838x3710x80
 |-
-|''oriname''_raw.mrc
-|raw_gaincorrectedstack_2D
+|raw_gaincorrectedstack.mrc
+|
 |MRC, 3838x3710x1
 |-
-|''oriname''_raw_fft.mrc
-|raw_gaincorrectedstack_2D_fft
+|raw_gaincorrectedstack_fft.mrc
+|
 |MRC, 3838x3710x1
 |}
 
@@ -58,17 +58,25 @@ Data collection on Titan Krios, run by SerialEM.
 ! Variable names
 ! Type
 |-
-|''oriname''_aligned.mrcs
+|movie_aligned.mrcs
 |movie_stackname
 |MRC, 3838x3710x80
 |-
-|''oriname''_aligned.mrc
+|movie_aligned.mrc
 |movie_stackname_2D
 |MRC, 3838x3710x1
 |-
-|''oriname''_aligned_fft.mrc
+|movie_aligned_fft.mrc
 |movie_stackname_2D_fft
 |MRC, 3838x3710x1
+|-
+|translations.png
+|
+|PNG file (drift trajectory figure)
+|-
+|CTFDiag.png
+|
+|PNG file (CTF Thonring fit figure)
 |}
 
 ====Files after the 2dx intialize files script:====
@@ -77,19 +85,11 @@ Data collection on Titan Krios, run by SerialEM.
 ! Variable names
 ! Type
 |-
-|''oriname''_aligned.mrcs
-|movie_stackname
-|MRC, 3838x3710x80
-|-
-|''oriname''_aligned.mrc
-|movie_stackname_2D
-|MRC, 3838x3710x1
-|-
-|''oriname''_2dx.mrc
+|image_2dx.mrc
 |nonmaskimagename
 |MRC, 3840x3840x1 (square)
 |-
-|m''oriname''_2dx.mrc
+|mimage_2dx.mrc
 |imagename
 |MRC, 3840x3840x1 (square)
 |}
@@ -103,4 +103,19 @@ Data collection on Titan Krios, run by SerialEM.
 |image_ctfcor.mrc
 |
 |MRC, 3840x3840x1
+|}
+
+====Files after the 2dx Unbending script:====
+{|
+! File names
+! Variable names
+! Type
+|-
+|ManualMasking_UnbendPlot.mrc
+|
+|MRC (Unbending profile figure)
+|-
+|IQplot.mrc
+|
+|MRC (IQ Plot figure)
 |}
