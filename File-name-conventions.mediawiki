@@ -40,15 +40,15 @@ Data collection on Titan Krios, run by SerialEM.
 ! Type
 |-
 |raw_gaincorrectedstack.mrcs
-|
+|raw_gaincorrectedstack
 |MRC, 3838x3710x80
 |-
 |raw_gaincorrectedstack.mrc
-|
+|raw_gaincorrectedstack_2D
 |MRC, 3838x3710x1
 |-
 |raw_gaincorrectedstack_fft.mrc
-|
+|raw_gaincorrectedstack_2D_fft
 |MRC, 3838x3710x1
 |}
 
