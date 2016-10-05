@@ -100,6 +100,10 @@ Data collection on Titan Krios, run by SerialEM.
 ! Variable names
 ! Type
 |-
+|ThonRingFit.mrc
+|
+|MRC, 400x400x1
+|-
 |image_ctfcor.mrc
 |
 |MRC, 3840x3840x1
