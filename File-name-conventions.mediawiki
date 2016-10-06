@@ -8,14 +8,17 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |''oriname''.tif        
 |imagename_original (path) 
+|PS2_00001_Sep22_18.10.51.mrc
 |TIFF, LZV compressed, 3838x3710x80
 |-
 |Gainreference.dm4    
 |gainref_original (path) 
-|   DM4 file, 3838x3710x1
+|CountRef_TssA_Sep28_15.27.14.dm4
+|DM4 file, 3838x3710x1
 |-
 |Countdefects.txt     
 |defects_original (path) 
+|CountDefects_TssA_Sep28_15.27.14.txt
 | ASCII list of defect pixels (?)
 |}
 
@@ -28,10 +31,12 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |''oriname''.mrcs
 |import_rawstack
+|PS2_00001_Sep22_18.10.51.mrcs
 |MRC, 3838x3710x80
 |-
 |Gainreference.dm4
 |import_gainref 
+|CountRef_TssA_Sep28_15.27.14.dm4
 |DM4 file, 3838x3710x1
 |}
 
@@ -44,13 +49,16 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |raw_gaincorrectedstack.mrcs
 |raw_gaincorrectedstack
+|raw_gaincorrectedstack
 |MRC, 3838x3710x80
 |-
 |raw_gaincorrectedstack.mrc
 |
+|
 |MRC, 3838x3710x1
 |-
 |raw_gaincorrectedstack_fft.mrc
+|
 |
 |MRC, 3838x3710x1
 |}
@@ -64,21 +72,26 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |movie_aligned.mrcs
 |movie_stackname
+|movie_aligned
 |MRC, 3838x3710x80
 |-
 |movie_aligned.mrc
+|
 |
 |MRC, 3838x3710x1
 |-
 |movie_aligned_fft.mrc
 |
+|
 |MRC, 3838x3710x1
 |-
 |translations.png
 |
+|
 |PNG file (drift trajectory figure)
 |-
 |CTFDiag.png
+|
 |
 |PNG file (CTF Thonring fit figure)
 |}
@@ -92,10 +105,12 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |image_2dx.mrc
 |nonmaskimagename
+|PS2_00001_Sep22_18_10_51
 |MRC, 3840x3840x1 (square)
 |-
 |mimage_2dx.mrc
 |imagename
+|mPS2_00001_Sep22_18_10_51
 |MRC, 3840x3840x1 (square)
 |}
 
@@ -108,9 +123,11 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |ThonRingFit.mrc
 |
+|
 |MRC, 400x400x1
 |-
 |image_ctfcor.mrc
+|
 |
 |MRC, 3840x3840x1
 |}
@@ -124,9 +141,11 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |ManualMasking_UnbendPlot.mrc
 |
+|
 |MRC (Unbending profile figure)
 |-
 |IQplot.mrc
+|
 |
 |MRC (IQ Plot figure)
 |}
