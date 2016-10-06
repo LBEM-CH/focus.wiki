@@ -3,6 +3,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |''oriname''.tif        
@@ -22,6 +23,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |''oriname''.mrcs
@@ -37,6 +39,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |raw_gaincorrectedstack.mrcs
@@ -56,6 +59,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |movie_aligned.mrcs
@@ -83,6 +87,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |image_2dx.mrc
@@ -98,6 +103,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |ThonRingFit.mrc
@@ -113,6 +119,7 @@ Data collection on Titan Krios, run by SerialEM.
 {|
 ! File names
 ! Variable names
+! Example contents
 ! Type
 |-
 |ManualMasking_UnbendPlot.mrc
