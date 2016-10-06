@@ -8,17 +8,17 @@ Data collection on Titan Krios, run by SerialEM.
 |-
 |''oriname''.tif        
 |imagename_original (path) 
-|PS2_00001_Sep22_18.10.51.mrc
+|/home/myfolder/PS2_00001_Sep22_18.10.51.mrc
 |TIFF, LZV compressed, 3838x3710x80
 |-
 |Gainreference.dm4    
 |gainref_original (path) 
-|CountRef_TssA_Sep28_15.27.14.dm4
+|/home/myfolder/CountRef_TssA_Sep28_15.27.14.dm4
 |DM4 file, 3838x3710x1
 |-
 |Countdefects.txt     
 |defects_original (path) 
-|CountDefects_TssA_Sep28_15.27.14.txt
+|/home/myfolder/CountDefects_TssA_Sep28_15.27.14.txt
 | ASCII list of defect pixels (?)
 |}
 
