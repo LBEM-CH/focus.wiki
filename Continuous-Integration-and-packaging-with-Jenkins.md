@@ -1,4 +1,4 @@
-Continuous integration of 2DX Software is done using Jenkins and can be found here: https://bs-ci02.ethz.ch:8082/
+Continuous integration of 2DX Software is done using Jenkins and can be found here: bs-ci02.ethz.ch:8082/
 
 # Continuous Integration Jobs
 
@@ -12,15 +12,20 @@ Master node controls the slaves and automatically triggers build jobs on them. T
 - cina-buildtst02: Ubuntu Machine (in one of the server rooms)
 - cina-zenon01: Ubuntu Machine (near Titan)
 - cina-buildtst03: Fedora Machine
-- bs-msvr04: OSX 10.9
-- bs-vmsvr04: OSX 10.10
-- bs-vmsvr05: OSX 10.11
+- bs-mm-compile09: OSX 10.10
+- bs-mm-compile10: OSX 10.11
+- bs-mm-compile11: OSX 10.12
 
 Note that bs-hudson has the admin right in all these machines.
 
 # Creating a new slave node
 First of all to create a slave node go to: http://bs-ci02.ethz.ch:8082/computer/ and use the link "New Node" on left menu. If possible use the option to copy settings from the nearest architecture possible and then change few options like description, name. Finally when done, launch the slave agent. If java is properly installed it should work. Otherwise try to add the following file in home folder: ~/.ssh/authorize_keys. The contents of this file should be copied from existing node.
 The should create a new slave node.
+
+Sometimes jenkins complains: Authentication method password not supported by the server at this stage
+ 
+What is to be done in this case is to edit the file /etc/ssh/sshd_config and change PasswordAuthentication yes
+
 
 ## Installing new software
 A bunch of new software would have to be installed for everything to work smoothly. The list goes as below:
@@ -157,4 +162,3 @@ Some examples of the build scripts that can be specified in CI jobs
     
         sh ./packaging/upload_to_server.sh ./packages/${dmg_basename}-OSX_10.10.dmg "http://www.2dx.unibas.ch/download/osx/osx-10.10/developmental"
     fi
-
