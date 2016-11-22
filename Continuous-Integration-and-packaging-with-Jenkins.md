@@ -52,6 +52,17 @@ One would need to probably install packages like gcc/g++/gfortran using homebrew
     /usr/local/bin:/opt/bin:/opt/local/bin:/usr/bin/:/usr/sbin
 
 Make sure that the gcc/g++ from the clag is not used to build otherwise it will fail. 
+When building a package change_dylibs.sh expects the following library paths. Make sure they exist, if not please link them correctly.
+    /usr/local/lib/libfftw3.3.dylib
+    /usr/local/lib/libfftw3f.3.dylib
+    /usr/local/lib/libfftw3_threads.3.dylib
+    /usr/local/lib/libfftw3f_threads.3.dylib
+    /usr/local/lib/libgfortran.3.dylib
+    /usr/local/lib/libquadmath.0.dylib
+    /usr/local/lib/libstdc++.6.dylib
+    /usr/local/lib/libgcc_s.1.dylib
+    /usr/local/lib/libgomp.1.dylib
+    /usr/lib/libSystem.B.dylib
 
 ### OSX High DPI Settings
 To make sure that on Retina screens of OSX 2DX does not look pixelated, some properties have to be added to the info.plist file of the package. We use CMAKE to build the packages. There is no way to introduce these properties using the CMakeLists.txt, as they are missing in the template. So we will have to change the template to introduce these properties. Following file is to be edited:
