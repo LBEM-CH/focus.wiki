@@ -40,9 +40,9 @@ A bunch of new software would have to be installed for everything to work smooth
 Qt5 installation is identified using qmake. So qmake should be in path.
 
 ## Setting up webDAV
-Apart from the installation one needs to create a file named .netrc on home path which can be used by webDAV client cadaver to automatically login while uploading to the server. This file contains the following lines
+Apart from the installation one needs to create a file named .netrc on home path which can be used by webDAV client cadaver to automatically login while uploading to the server. This file contains the following lines (make sure that the machine does not contain any https:// or x.uni.ch/files
 
-    machine https://www.2dx.unibas.ch
+    machine www.2dx.unibas.ch
     login night
     passwd <>
 
