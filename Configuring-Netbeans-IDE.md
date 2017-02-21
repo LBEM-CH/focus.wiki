@@ -10,12 +10,16 @@ Also before proceeding further make sure that you have following required depend
 
 ## Installing Qt5
 Use brew to install qt5:
-    brew install qt5
 
-Properly link the installed qt5
-    brew link --force qt5
-    ln -s /usr/local/Cellar/qt5/5.x.x/mkspecs /usr/local/mkspecs 
-    ln -s /usr/local/Cellar/qt5/5.x.x/plugins /usr/local/plugins
+    ``brew install qt5``
+
+Properly link the installed qt5:
+
+    ``brew link --force qt5``
+
+    ``ln -s /usr/local/Cellar/qt5/5.x.x/mkspecs /usr/local/mkspecs ``
+
+    ``ln -s /usr/local/Cellar/qt5/5.x.x/plugins /usr/local/plugins``
 
 Please note that the 5.x.x depends on the Qt version installed
 
@@ -27,10 +31,10 @@ Download Netbeans for C/C++ from https://netbeans.org/downloads/ depending on yo
 
 ## Configuring Netbeans
 Go to Preferences and C/C++ tab. On the C++ Compiler add the following include directories using the Add button on right.
-    /usr/local/opt/qt5/include/QtCore
-    /usr/local/opt/qt5/include/QtConcurrent
-    /usr/local/opt/qt5/include/QtWidgets
-    /usr/local/opt/qt5/include/QtGui
+    ``/usr/local/opt/qt5/include/QtCore``
+    ``/usr/local/opt/qt5/include/QtConcurrent``
+    ``/usr/local/opt/qt5/include/QtWidgets``
+    ``/usr/local/opt/qt5/include/QtGui``
 
 ## Set up Focus on netbeans
 
