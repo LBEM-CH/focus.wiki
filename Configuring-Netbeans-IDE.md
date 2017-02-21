@@ -11,15 +11,13 @@ Also before proceeding further make sure that you have following required depend
 ## Installing Qt5
 Use brew to install qt5:
 
-    ``brew install qt5``
+    brew install qt5
 
 Properly link the installed qt5:
 
-    ``brew link --force qt5``
-
-    ``ln -s /usr/local/Cellar/qt5/5.x.x/mkspecs /usr/local/mkspecs ``
-
-    ``ln -s /usr/local/Cellar/qt5/5.x.x/plugins /usr/local/plugins``
+    brew link --force qt5
+    ln -s /usr/local/Cellar/qt5/5.x.x/mkspecs /usr/local/mkspecs 
+    ln -s /usr/local/Cellar/qt5/5.x.x/plugins /usr/local/plugins
 
 Please note that the 5.x.x depends on the Qt version installed
 
