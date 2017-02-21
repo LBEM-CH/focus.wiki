@@ -46,6 +46,11 @@ Apart from the installation one needs to create a file named .netrc on home path
     login night
     passwd <>
 
+## Linux specific settings
+The folder /opt should be writable by all users. So follow the following command:
+
+    sudo chmod a+w /opt
+
 ## OSX specific settings
 One would need to probably install packages like gcc/g++/gfortran using homebrew or macports. If done so, the following should be added to path:
 
