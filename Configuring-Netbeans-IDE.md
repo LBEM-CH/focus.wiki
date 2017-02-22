@@ -33,6 +33,7 @@ Go to Preferences and C/C++ tab. On the C++ Compiler add the following include d
     ``/usr/local/opt/qt5/include/QtConcurrent``
     ``/usr/local/opt/qt5/include/QtWidgets``
     ``/usr/local/opt/qt5/include/QtGui``
+    ``/usr/local/opt/qt5/include/QtNetwork``
 
 ## Set up Focus on netbeans
 
