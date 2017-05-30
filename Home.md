@@ -11,10 +11,6 @@ To contribute to the source code just sign up to GitHub and contact the develope
 ### Advanced User Guides
 [File name conventions](https://github.com/C-CINA/2dx/wiki/File-name-conventions)
 
-[Motion Correction GUI](https://github.com/C-CINA/2dx/wiki/Automated-Drift-Correction-GUI)
-
-[2dx_automator User Documentation](https://github.com/C-CINA/2dx/wiki/2dx_automator)
-
 [Move image to second project](https://github.com/C-CINA/2dx/wiki/Export-image-to-second-project)
 
 ### Developer Guides
