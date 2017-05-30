@@ -1,9 +1,9 @@
 This side describes how a new 2dx release is generated
-
-1. Upgrade the version number in the top-level `CMakeLists.txt` file. 
-2. Add all changes to the `changes.htm.in` file.
-3. Edit the mac-package about file
-4. Run the build all script locally on your machine (do an out-of-binary installation)
-5. Push to master branch
-6. Wait until the new release is online and then upload the newly generated `changes.htm` file to the 2dx server [changes.htm on 2dx server](http://www.2dx.unibas.ch/documentation/2dx-software/version-change-log)
-8. Write a post to the mailing list
+ 
+1. Add all changes to the `changes.htm.in` file
+2. Push to master branch
+3. Do a release of this commit on Github
+4. Wait until the new release is uploaded by the jenkins server nodes
+5. Change the file names on focus webDav server subfolder `packages` from `***-dav-***` to `***-stable-***`
+6. Put a new developmental version on Focus source code in CMakeLists.txt
+7. Write a post to the mailing list (if needed)
