@@ -1,6 +1,6 @@
 ## Focus Developer zone
 
-To contribute to the source code just sign up to GitHub and contact the developers under nikhil.biyani@unibas.ch or submit an issue to the bug-tracker.
+To contribute to the source code just sign up to GitHub and contact the developers under henning.stahlberg@unibas.ch or submit an issue to the bug-tracker.
 
 ### User Guides
 
