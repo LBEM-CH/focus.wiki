@@ -2,7 +2,7 @@
 
 To contribute to the source code just sign up to GitHub and contact the developers under henning.stahlberg@unibas.ch or submit an issue to the bug-tracker.
 
-### User Guides
+### User Guides for 2D Electron Crystallography
 
 [Beginners User Guide](http://www.2dx.unibas.ch/documentation/2dx-software/2dx-user-manual-.pdf)
 
